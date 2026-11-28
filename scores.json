@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T05:12:00.924244+00:00",
+  "updated": "2026-11-28T14:38:18.764397+00:00",
   "scores": {
     "phillies": {
       "recent": [],
@@ -195,6 +195,18 @@
           "status": "scheduled"
         },
         {
+          "date": "12/5",
+          "home": "ATL",
+          "away": "PHI",
+          "homeLogo": "",
+          "awayLogo": "",
+          "league": "NBA",
+          "name": "Philadelphia 76ers at Atlanta Hawks",
+          "shortName": "PHI @ ATL",
+          "time": "7:00 PM ET",
+          "status": "scheduled"
+        },
+        {
           "date": "12/13",
           "home": "PHI",
           "away": "ORL",
@@ -215,18 +227,6 @@
           "league": "NBA",
           "name": "Philadelphia 76ers at Orlando Magic",
           "shortName": "PHI @ ORL",
-          "time": "7:00 PM ET",
-          "status": "scheduled"
-        },
-        {
-          "date": "12/18",
-          "home": "PHI",
-          "away": "DAL",
-          "homeLogo": "",
-          "awayLogo": "",
-          "league": "NBA",
-          "name": "Dallas Mavericks at Philadelphia 76ers",
-          "shortName": "DAL @ PHI",
           "time": "7:00 PM ET",
           "status": "scheduled"
         }
