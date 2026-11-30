@@ -1,7 +1,17 @@
 {
-  "updated": "2026-11-30T01:39:29.970830+00:00",
-  "count": 172,
+  "updated": "2026-11-30T10:42:40.006805+00:00",
+  "count": 158,
   "articles": [
+    {
+      "title": "Eagles reportedly expected to keep Joe Milton as backup QB in 2027",
+      "description": "After a historic Thanksgiving performance that resulted in a 21-point comeback, the Eagles are expected to tender Joe Milton and try to keep him as their backup quarterback in 2027, according to a report by NFL Insider Ian Rapoport. Milton is set to ",
+      "link": "",
+      "pubDate": "2026-11-29T17:21:39-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
     {
       "title": "Eagles QB Tanner McKee, DB Michael Carter II Seen As Trade Candidates",
       "description": "The Eagles lost once again on Sunday. Their record now sits at 2-7, and attention will turn to the possibility of multiple players being offloaded ahead of the trade deadline. A blockbuster deal...",
@@ -23,14 +33,24 @@
       "source": "PhillyVoice Flyers"
     },
     {
-      "title": "Luis Arraez reportedly agrees to multi-year deal with Yankees",
-      "description": "Luis Arraez, the Phillies big splash at the 2026 trade deadline, is heading to the Bronx. Arraez is reportedly signing with the New York Yankees, per MLB.coms Mark Feinsand. The deal is for three years and $45 million. Hell likely slot in as the Yank",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-new-york-yankees-luis-arraez-free-agent-mlb-news/",
-      "pubDate": "Sun, 29 Nov 2026 22:52:24 +0000",
-      "author": "Destiny Lugardo",
+      "title": "Flyers reportedly engaged in serious trade talks with two teams",
+      "description": "Its still early in trade season with the fact that were still a few months away from the NHLs trade deadline on March 1 but that doesnt mean something cant happen before then. And the noise around the Philadelphia Flyers is getting plenty loud. While",
+      "link": "https://www.broadstreethockey.com/post/flyers-reportedly-engaged-in-serious-trade-talks-with-two-teams/",
+      "pubDate": "Mon, 30 Nov 2026 05:25:22 +0000",
+      "author": "Thomas Williams",
       "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
+      "team": "flyers",
+      "source": "Broad Street Hockey"
+    },
+    {
+      "title": "A Thrilling Ending to A Disappointing Season",
+      "description": "The Eagles aren\u2019t the only team from Philly that gave fans a thrill over Thanksgiving weekend in an away game. [] The post A Thrilling Ending to A Disappointing Season appeared first on Philadelphia Sports Nation.",
+      "link": "https://phlsportsnation.com/2026/11/30/a-thrilling-ending-to-a-disappointing-season/",
+      "pubDate": "Mon, 30 Nov 2026 05:03:35 +0000",
+      "author": "Michael Thomas Leibrandt",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "PHL Sports Nation"
     },
     {
       "title": "Danny Briere fiercely defends Matvei Michkov after disciplinary drama",
@@ -93,16 +113,6 @@
       "source": "Liberty Ballers"
     },
     {
-      "title": "The ongoing Matvei Michkov drama is becoming a no-win situation for everyone",
-      "description": "It appeared to be your run-of-the-mill Black Friday afternoon game for the Flyers. A loss to Washington on Wednesday night ended the chance for a four-game winning streak. But playing the lowly Vancouver Canucks might be the quickest way to start put",
-      "link": "https://www.broadstreethockey.com/post/the-ongoing-matvei-michkov-drama-is-becoming-a-no-win-situation-for-everyone/",
-      "pubDate": "Sat, 28 Nov 2026 03:23:36 +0000",
-      "author": "Jason MacNeil",
-      "thumbnail": null,
-      "team": "flyers",
-      "source": "Broad Street Hockey"
-    },
-    {
       "title": "Who\u2019s got Cup fever?! Sixers dominate Pacers, win Group B, advance to knockout stage",
       "description": "The Cup continues to bring the best out of the game\u2019s greatest. The Sixers handled the Indiana Pacers 111-87 Friday night. They advance to the Knockout Stage of the NBA Cup for the first time as a franchise, winning Eastern Conference Group B. They\u2019r",
       "link": "",
@@ -111,16 +121,6 @@
       "thumbnail": null,
       "team": "sixers",
       "source": "Liberty Ballers"
-    },
-    {
-      "title": "Eagles 2027 first-round pick tracker",
-      "description": "The Philadelphia Eagles currently have two first-round picks in the 2027 NFL Draft: their own and the Jacksonville Jaguars\u2019 via the Jordan Davis trade. As we\u2019ve done here at Bleeding Green Nation in the past when the Birds held multiple first-round p",
-      "link": "",
-      "pubDate": "2026-11-27T16:32:10-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
     },
     {
       "title": "RECAP: A Game Full of History; Eagles Beat Dallas Cowboys on Thanksgiving, 39\u201338",
@@ -183,16 +183,6 @@
       "source": "PhillyVoice Sixers"
     },
     {
-      "title": "Which outfielder should the Phillies target in free agency?",
-      "description": "The Phillies need an outfielder. They will acquire at least one this offseason via trade or free agency. There are options at the top of the free agent market. Among the big ticket outfielders available are Seiya Suzuki, Randy Arozarena and Teruaki S",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-mlb-free-agent-outfield-targets/",
-      "pubDate": "Mon, 23 Nov 2026 21:47:50 +0000",
-      "author": "Destiny Lugardo",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
-    },
-    {
       "title": "The Eagles' defense finally caused frustration for their opponent, instead of themselves",
       "description": "Without their All Pro linebacker and undermanned in other positions, the Eagles flipped the script and got big games from Jihaad Campbell and Jeremiah Trotter Jr.",
       "link": "https://www.phillyvoice.com/eagles-linebackers-steelers-jihaad-campbell-jeremiah-trotter-injuries-zack-baun/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
@@ -223,16 +213,6 @@
       "source": "PhillyVoice Sixers"
     },
     {
-      "title": "Phillies trade for reliever expected to miss entire 2027 season after surgery",
-      "description": "The Phillies made a move geared more toward the future on Friday evening, acquiring an injured reliever who is unlikely pitch in 2027. Right-hander Jordan Leasure was added to Philadelphias roster after being designated for assignment by the White So",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-trade-news-jordan-leasure-injury-tommy-john-surgery-tendered-non-tendered-roster-moves/",
-      "pubDate": "Fri, 20 Nov 2026 23:23:14 +0000",
-      "author": "Ty Daubert",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
-    },
-    {
       "title": "For a night, the Flyers defied their worst narratives",
       "description": "Travis Konecny, Jamie Drysdale, and the Flyers, with rumors spinning around them, turned in an effort that flew in the face of all the noise.",
       "link": "https://www.phillyvoice.com/flyers-defy-worst-narratives-travis-konecny-cam-york-rumors-nhl-senators-win/?utm_source=flyers&utm_medium=rss&utm_campaign=pv-site",
@@ -261,26 +241,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2025-03-18T020750Z_392776130_MT1USATODAY25699373_RTRMADP_3_MLB-SPRING-TRAI.JPG",
       "team": "phillies",
       "source": "PhillyVoice"
-    },
-    {
-      "title": "Kyle Schwarber wins second career Silver Slugger Award",
-      "description": "Its been quite a week for Kyle Schwarber. He was inducted into the Indiana University Athletics Hall of Fame over the weekend and won his second Silver Slugger Award. Schwarber was named the National League Silver Slugger Award winner at DH on Tuesda",
-      "link": "https://www.philliesnation.com/2026/11/kyle-schwarber-news-silver-slugger-2026-mlb/",
-      "pubDate": "Tue, 17 Nov 2026 23:56:19 +0000",
-      "author": "Destiny Lugardo",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
-    },
-    {
-      "title": "With non-tender deadline approaching, here\u2019s how much each arbitration-eligible Phillie is projected to make in 2027",
-      "description": "Here are MLB Trade Rumors' salary projections for the eight arbitration-eligible Phillies in 2027.",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-mlb-news-non-tender-deadline-arbitration-eligible-players-salary-projection-brandon-marsh-bryson-stott-orion-kerkering/",
-      "pubDate": "Sun, 15 Nov 2026 17:27:12 +0000",
-      "author": "Nathan Ackerman",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
     },
     {
       "title": "What we know (or think we know) about the Phillies offseason plans",
@@ -403,14 +363,44 @@
       "source": "SportsTalk Philly"
     },
     {
+      "title": "Eagles vs. Cardinals odds: Opening lines for Week 13 matchup",
+      "description": "Are the Philadelphia Eagles about to follow up a seven-game losing streak with a three-game winning streak? The odds are in their favor. The Birds opened as 3.5-point road favorites over the Arizona Cardinals in Week 13, according to FanDuel. The Car",
+      "link": "",
+      "pubDate": "2026-11-29T21:43:28-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "NFC Playoff Picture: Eagles get no help with Giants and Commanders winning",
+      "description": "Dreams of the Philadelphia Eagles making an unlikely playoff push were dampened on Sunday. The Birds really needed the New York Giants and Washington Commanders to lose to work towards keeping hope alive. That did not happen. It\u2019s especially unfortun",
+      "link": "",
+      "pubDate": "2026-11-29T20:23:27-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
       "title": "Report: Luis Arr\u00e1ez signs with Yankees, continuing the Phillies' infield exodus",
       "description": "With their second baseman gone, the Phillies have yet another infield hole to fill.",
       "link": "https://www.phillyvoice.com/phillies-second-baseman-luis-arraez-signs-yankees-mlb-free-agency-lockout-news-rumors/?utm_source=phillies&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Mon, 30 Nov 2026 00:13:53 +0000",
+      "pubDate": "Mon, 30 Nov 2026 01:15:16 +0000",
       "author": "Geoff Mosher",
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-09-05T233705Z_359504018_MT1USATODAY29751527_RTRMADP_3_MLB-ATLANTA-BRA.JPG",
       "team": "phillies",
       "source": "PhillyVoice"
+    },
+    {
+      "title": "NFL Week 12 Late Games information and discussion",
+      "description": "Now that the Week 12 early games are over, it\u2019s time to take a look at your late-afternoon viewing options, featuring the Seattle Seahawks on the road against the San Francisco 49ers. You can [CLICK HERE] for a full Week 12 Eagles fan rooting guide. ",
+      "link": "",
+      "pubDate": "2026-11-29T16:04:00-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
     },
     {
       "title": "NFL Week 12 Early Games Information and Discussion",
@@ -431,16 +421,6 @@
       "thumbnail": null,
       "team": "eagles",
       "source": "Bleeding Green Nation"
-    },
-    {
-      "title": "Edmundo Sosa to sign multi-year deal with Minnesota Twins",
-      "description": "Edmundo Sosa has a new home. The former Phillies utility man is signing with the Minnesota Twins, per ESPNs Jeff Passan. The deal is for two years and $17.5 million, with incentives that could see him earn up to $21 million. Sosa can also opt out aft",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-edmundo-sosa-news-offseason-signing-minnesota-twins/",
-      "pubDate": "Sun, 29 Nov 2026 14:11:03 +0000",
-      "author": "Destiny Lugardo",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
     },
     {
       "title": "The Phillies lost another infielder, as fan favorite Edmundo Sosa reportedly signs with Twins",
@@ -643,36 +623,6 @@
       "source": "Liberty Ballers"
     },
     {
-      "title": "Eagles at Cowboys snap counts: Ty Robinson came up big despite limited playing time",
-      "description": "The official snap counts from the Philadelphia Eagles\u2019 Week 12 Thanksgiving win over the Dallas Cowboys are in! Let\u2019s take a look and run through some analysis. OFFENSE DEFENSE SPECIAL TEAMS DID NOT PLAY ACTIVE: Tanner McKee DID NOT PLAY: Arnold Ebik",
-      "link": "",
-      "pubDate": "2026-11-27T17:37:08-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
-      "title": "NFC Playoff Picture: Dare to dream about the Eagles in the postseason?!",
-      "description": "Let\u2019s acknowledge this much from the top: the Philadelphia Eagles are probably not going to make the playoffs. Even after beating the Dallas Cowboys on Thanksgiving, the 4-7 Birds are listed at +3000 to qualify for the postseason on FanDuel. Going by",
-      "link": "",
-      "pubDate": "2026-11-27T16:32:37-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
-      "title": "Eagles News: \u201cOne of the darkest Thanksgiving Day games ever for the Dallas Cowboys\u201d",
-      "description": "Welcome to The Linc, the daily Philadelphia Eagles news and links roundup at Bleeding Green Nation! Man. What a great game. What an awesome Thanksgiving. This 2026 season has largely stunk. But that win is a moment in time we\u2019ll always have forever. ",
-      "link": "",
-      "pubDate": "2026-11-27T14:52:35-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
       "title": "Linc OFF: The Other Side of Lincoln Financial Field",
       "description": "Discover the other side of Lincoln Financial Field. From international soccer and sold-out concerts to community initiatives, sustainability, and stadium tours, the home of the Philadelphia Eagles never truly powers down. The post Linc OFF: The Other",
       "link": "https://phlsportsnation.com/2026/11/27/lincoln-financial-field-beyond-game-day/",
@@ -863,16 +813,6 @@
       "source": "PhillyVoice Eagles"
     },
     {
-      "title": "Alec Bohm set to sign with Royals after seven seasons with Phillies, report says",
-      "description": "Infielder Alec Bohm\u2019s time with the Phillies is up after seven seasons. The former All-Star has agreed to a deal with the Kansas City Royals, MLB Network\u2019s Jon Morosi reported on Wednesday. Bohm, 30, batted .273 with a .735 OPS since debuting for the",
-      "link": "https://www.philliesnation.com/2026/11/alec-bohm-set-to-sign-with-royals-after-seven-seasons-with-phillies-report-says/",
-      "pubDate": "Wed, 25 Nov 2026 15:53:11 +0000",
-      "author": "Ty Daubert",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
-    },
-    {
       "title": "Tracking 2026-27 Sixers' buzzer-beaters, with a leaderboard and videos",
       "description": "Consider this your one-stop shop for videos and numbers detailing the Sixers' penchant for end-of-clock shot-making.",
       "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-highlights-buzzer-beaters-nba-lebron-james-tyrese-maxey-joel-embiid-jaylen-brown-vj-edgecombe/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
@@ -963,16 +903,6 @@
       "source": "PhillyVoice Eagles"
     },
     {
-      "title": "Phillies miss out on Teruaki Sato",
-      "description": "Teruaki Sato, a two-time MVP in Nippon Professional Baseballs Central League, is heading to Chicago. ESPNs Jeff Passan reports that Sato is signing with the Chicago Cubs on a six-year, $120 million contract. He is expected to play a corner outfield s",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-teruaki-sato-dave-dombrowski-news-offseason-mlb/",
-      "pubDate": "Tue, 24 Nov 2026 15:42:33 +0000",
-      "author": "Destiny Lugardo",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
-    },
-    {
       "title": "Sixers start hot, finish cold, buried by Blazers' threes in fourth loss of season",
       "description": "Playing without Joel Embiid proved too challenging in the Sixers' loss to the Portland Trail Blazers on Monday.",
       "link": "https://www.phillyvoice.com/sixers-news-analysis-76ers-trailblazers-lebron-james-joel-embiid-jaylen-brown-jabari-walker-dominick-barlow-nba/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
@@ -1053,16 +983,6 @@
       "source": "PhillyVoice Sixers"
     },
     {
-      "title": "The Single-Finger Stretch Strikes Again: Nick Sirianni, the Fans, and the Breaking Point",
-      "description": "We completely get it, Nick. It wasn\u2019t an intentional move while walking off of the field at Lincoln Financial towards [] The post The Single-Finger Stretch Strikes Again: Nick Sirianni, the Fans, and the Breaking Point appeared first on Philadelphia ",
-      "link": "https://phlsportsnation.com/2026/11/22/the-single-finger-stretch-strikes-again/",
-      "pubDate": "Sun, 22 Nov 2026 12:50:11 +0000",
-      "author": "Michael Thomas Leibrandt",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "PHL Sports Nation"
-    },
-    {
       "title": "Dominick Barlow debuts and Joel Embiid cleans the glass in Sixers' win over Bucks",
       "description": "Thanks to Dominick Barlow's season debut, more excellent bench play and steady production from the stars, the Sixers improved to 14-3.",
       "link": "https://www.phillyvoice.com/sixers-vs-bucks-76ers-news-analysis-dominick-barlow-debut-highlights-stats-lebron-james-joel-embiid-nba-kcp/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
@@ -1091,26 +1011,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2024-08-03T174554Z_295924989_MT1USATODAY23902264_RTRMADP_3_FLOSPORTS-FLOHO.JPG",
       "team": "flyers",
       "source": "PhillyVoice Flyers"
-    },
-    {
-      "title": "Phillies agree with Rafael March\u00e1n, two others on 2027 contracts in series of moves at non-tender deadline",
-      "description": "In the wake of a renewed interest in shaking up the backup catcher role, the Phillies on Friday announced that their No. 2 backstop will remain with the club for the time being. Rafael March\u00e1n and the Phillies agreed to terms on a contract ahead of F",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-news-rafael-marchan-contract-2027-non-tender-deadline-orion-kerkering-brandon-marsh-tanner-banks/",
-      "pubDate": "Fri, 20 Nov 2026 23:54:20 +0000",
-      "author": "Nathan Ackerman",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
-    },
-    {
-      "title": "Phillies non-tender outfielder as part of a series of moves",
-      "description": "In a bit of a surprise, the Phillies have non-tendered outfielder Bryan De La Cruz. De La Cruz, a right-handed hitting platoon bat, was called up to the Phillies in July and batted .280 with a .762 OPS in 75 major league at-bats. De La Cruz was arbit",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-non-tender-mlb-bryan-de-la-cruz-outfielder/",
-      "pubDate": "Fri, 20 Nov 2026 23:17:57 +0000",
-      "author": "Destiny Lugardo",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
     },
     {
       "title": "Full injury reports for Sixers-Bucks on Saturday",
@@ -1153,16 +1053,6 @@
       "source": "PhillyVoice Sixers"
     },
     {
-      "title": "Phillies add Bryan Rincon to 40-man roster ahead of Rule 5 protection deadline",
-      "description": "The Phillies have selected the contract of infielder Bryan Rincon, the team announced. The move protects him from being selected in the Rule 5 Draft. Teams have until 6 p.m. ET today to protect players from the draft. Rincon, 22, had his best offensi",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-bryan-rincon-outfield-rule-5-draft-news/",
-      "pubDate": "Tue, 17 Nov 2026 21:06:27 +0000",
-      "author": "Destiny Lugardo",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
-    },
-    {
       "title": "Cole Knuble is another young Flyer who's 'pushing jobs'",
       "description": "Knuble skates with an edge that might not save the Flyers this season, but will help shape their future.",
       "link": "https://www.phillyvoice.com/cole-knuble-flyers-pushing-jobs-scoring-2023-draft-results-denver-barkey-nhl/?utm_source=flyers&utm_medium=rss&utm_campaign=pv-site",
@@ -1203,16 +1093,6 @@
       "source": "PhillyVoice Sixers"
     },
     {
-      "title": "Seven former Phillies included on 2027 Baseball Hall of Fame ballot",
-      "description": "Seven former Phillies players have been listed on the 2027 Baseball Hall of Fame ballot, including three Wall of Famers and the 2008 World Series MVP. Bobby Abreu, Jimmy Rollins, Chase Utley and Cole Hamels are returning to the ballot for Baseball Wr",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-baseball-hall-of-fame-ballot-news-bobby-abreu-jimmy-rolllins-chase-utley-cole-hamels-jake-arrieta-jay-bruce-asdrubal-cabrera-bill-white-hof-cooperstown/",
-      "pubDate": "Tue, 17 Nov 2026 12:00:00 +0000",
-      "author": "Ty Daubert",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
-    },
-    {
       "title": "Flyers' Cam York gave 'a little bit less of an F' and at least has some forward momentum now",
       "description": "Cam York was one of the few Flyers to finish plus in the loss to Edmonton, and finally looked like the fluid defenseman most were hoping for.",
       "link": "https://www.phillyvoice.com/cam-york-flyers-forward-momentum-defense-struggle-stats-points-deke-oilers/?utm_source=flyers&utm_medium=rss&utm_campaign=pv-site",
@@ -1251,26 +1131,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-09-30T224920Z_1156479282_MT1USATODAY29961878_RTRMADP_3_NHL-PITTSBURGH.JPG",
       "team": "flyers",
       "source": "PhillyVoice Flyers"
-    },
-    {
-      "title": "Phillies reportedly agree to deal with former Nats and Mets pitcher Max Kranick",
-      "description": "The Phillies have found some rotation insurance. The club is reportedly in agreement with right-handed pitcher Max Kranick on a minor league deal, per The Athletics Will Sammon. Hell come to spring training as a non-roster invitee. If all five starte",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-max-kranick-news-offseason-mlb/",
-      "pubDate": "Sun, 15 Nov 2026 15:18:28 +0000",
-      "author": "Destiny Lugardo",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
-    },
-    {
-      "title": "How much money do the Phillies have coming off the books this offseason?",
-      "description": "The general managers meetings are over, moves are being made and the offseason is underway ahead of the impending Major League Baseball lockout. The Phillies have holes to address, whether thats before or after the lockout, and the expiration of some",
-      "link": "https://www.philliesnation.com/2026/11/how-much-money-do-the-phillies-have-coming-off-the-books-this-offseason/",
-      "pubDate": "Sat, 14 Nov 2026 18:34:30 +0000",
-      "author": "Ty Daubert",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
     },
     {
       "title": "Flyers thoughts: This Matvei Michkov situation isn't over",
