@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T23:46:19.188410+00:00",
+  "updated": "2026-12-01T12:34:59.373879+00:00",
   "scores": {
     "phillies": {
       "recent": [],
@@ -49,7 +49,7 @@
           "league": "MLB",
           "name": "Philadelphia Phillies at Miami Marlins",
           "shortName": "PHI @ MIA",
-          "time": "12:00 AM ET",
+          "time": "6:40 PM ET",
           "status": "scheduled"
         },
         {
@@ -61,7 +61,7 @@
           "league": "MLB",
           "name": "Philadelphia Phillies at Miami Marlins",
           "shortName": "PHI @ MIA",
-          "time": "12:00 AM ET",
+          "time": "6:40 PM ET",
           "status": "scheduled"
         },
         {
@@ -73,7 +73,7 @@
           "league": "MLB",
           "name": "Philadelphia Phillies at Miami Marlins",
           "shortName": "PHI @ MIA",
-          "time": "12:00 AM ET",
+          "time": "12:40 PM ET",
           "status": "scheduled"
         }
       ]
@@ -236,18 +236,6 @@
       "recent": [],
       "upcoming": [
         {
-          "date": "12/1",
-          "home": "WPG",
-          "away": "CHI",
-          "homeLogo": "",
-          "awayLogo": "",
-          "league": "NHL",
-          "name": "Chicago Blackhawks at Winnipeg Jets",
-          "shortName": "CHI @ WPG",
-          "time": "7:30 PM ET",
-          "status": "scheduled"
-        },
-        {
           "date": "12/4",
           "home": "NSH",
           "away": "CHI",
@@ -304,6 +292,18 @@
           "league": "NHL",
           "name": "Chicago Blackhawks at Winnipeg Jets",
           "shortName": "CHI @ WPG",
+          "time": "7:00 PM ET",
+          "status": "scheduled"
+        },
+        {
+          "date": "12/13",
+          "home": "CHI",
+          "away": "UTA",
+          "homeLogo": "",
+          "awayLogo": "",
+          "league": "NHL",
+          "name": "Utah Mammoth at Chicago Blackhawks",
+          "shortName": "UTA @ CHI",
           "time": "7:00 PM ET",
           "status": "scheduled"
         }
