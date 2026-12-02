@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:34:59.373879+00:00",
+  "updated": "2026-12-02T11:23:28.323048+00:00",
   "scores": {
     "phillies": {
       "recent": [],
@@ -159,18 +159,6 @@
       "recent": [],
       "upcoming": [
         {
-          "date": "12/2",
-          "home": "PHI",
-          "away": "MEM",
-          "homeLogo": "",
-          "awayLogo": "",
-          "league": "NBA",
-          "name": "Memphis Grizzlies at Philadelphia 76ers",
-          "shortName": "MEM @ PHI",
-          "time": "7:00 PM ET",
-          "status": "scheduled"
-        },
-        {
           "date": "12/3",
           "home": "PHI",
           "away": "DEN",
@@ -227,6 +215,18 @@
           "league": "NBA",
           "name": "Dallas Mavericks at Philadelphia 76ers",
           "shortName": "DAL @ PHI",
+          "time": "7:00 PM ET",
+          "status": "scheduled"
+        },
+        {
+          "date": "12/22",
+          "home": "CHA",
+          "away": "PHI",
+          "homeLogo": "",
+          "awayLogo": "",
+          "league": "NBA",
+          "name": "Philadelphia 76ers at Charlotte Hornets",
+          "shortName": "PHI @ CHA",
           "time": "7:00 PM ET",
           "status": "scheduled"
         }
