@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T13:58:11.270933+00:00",
+  "updated": "2026-12-04T08:26:45.122529+00:00",
   "scores": {
     "phillies": {
       "recent": [],
@@ -236,18 +236,6 @@
       "recent": [],
       "upcoming": [
         {
-          "date": "12/4",
-          "home": "NSH",
-          "away": "CHI",
-          "homeLogo": "",
-          "awayLogo": "",
-          "league": "NHL",
-          "name": "Chicago Blackhawks at Nashville Predators",
-          "shortName": "CHI @ NSH",
-          "time": "8:00 PM ET",
-          "status": "scheduled"
-        },
-        {
           "date": "12/5",
           "home": "STL",
           "away": "CHI",
@@ -305,6 +293,18 @@
           "name": "Utah Mammoth at Chicago Blackhawks",
           "shortName": "UTA @ CHI",
           "time": "7:00 PM ET",
+          "status": "scheduled"
+        },
+        {
+          "date": "12/18",
+          "home": "OTT",
+          "away": "CHI",
+          "homeLogo": "",
+          "awayLogo": "",
+          "league": "NHL",
+          "name": "Chicago Blackhawks at Ottawa Senators",
+          "shortName": "CHI @ OTT",
+          "time": "1:00 PM ET",
           "status": "scheduled"
         }
       ]
