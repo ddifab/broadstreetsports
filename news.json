@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T00:17:34.672822+00:00",
-  "count": 167,
+  "updated": "2026-12-05T08:33:36.760800+00:00",
+  "count": 153,
   "articles": [
     {
       "title": "Full injury reports for Sixers-Nuggets on Wednesday",
@@ -51,6 +51,16 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-10-28T234042Z_487909328_MT1USATODAY30210071_RTRMADP_3_NHL-PHILADELPHI.JPG",
       "team": "flyers",
       "source": "PhillyVoice Flyers"
+    },
+    {
+      "title": "Kevin Weekes says Flyers teammates have been \u2018picking on\u2019 Matvei Michkov",
+      "description": "Its been less than a month since ESPNs Kevin Weekes reported that Matvei Michkov would likely want a new start elsewhere. While it was shocking to hear, it wasnt something that came as a complete surprise given how Michkov has been treated in the pas",
+      "link": "https://www.broadstreethockey.com/post/kevin-weekes-says-flyers-teammates-have-been-picking-on-matvei-michkov/",
+      "pubDate": "Sat, 05 Dec 2026 03:48:09 +0000",
+      "author": "Ryan Gilbert",
+      "thumbnail": null,
+      "team": "flyers",
+      "source": "Broad Street Hockey"
     },
     {
       "title": "Jason Kelce weighs in on Flyers\u2019 Matvei Michkov drama",
@@ -213,16 +223,6 @@
       "source": "PHL Sports Nation"
     },
     {
-      "title": "Luis Arraez reportedly agrees to multi-year deal with Yankees",
-      "description": "Luis Arraez, the Phillies big splash at the 2026 trade deadline, is heading to the Bronx. Arraez is reportedly signing with the New York Yankees, per MLB.coms Mark Feinsand. The deal is for three years and $45 million. Hell likely slot in as the Yank",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-new-york-yankees-luis-arraez-free-agent-mlb-news/",
-      "pubDate": "Sun, 29 Nov 2026 22:52:24 +0000",
-      "author": "Destiny Lugardo",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
-    },
-    {
       "title": "Handing out 10 awards from the Eagles-Cowboys Thanksgiving game",
       "description": "Credit the Eagles, they're not quitting, even when they ended up down big against Dallas on Thanksgiving.",
       "link": "https://www.phillyvoice.com/handing-out-10-awards-eagles-cowboys-thanksgiving-game-2026/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
@@ -263,26 +263,6 @@
       "source": "PhillyVoice"
     },
     {
-      "title": "Which outfielder should the Phillies target in free agency?",
-      "description": "The Phillies need an outfielder. They will acquire at least one this offseason via trade or free agency. There are options at the top of the free agent market. Among the big ticket outfielders available are Seiya Suzuki, Randy Arozarena and Teruaki S",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-mlb-free-agent-outfield-targets/",
-      "pubDate": "Mon, 23 Nov 2026 21:47:50 +0000",
-      "author": "Destiny Lugardo",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
-    },
-    {
-      "title": "Phillies trade for reliever expected to miss entire 2027 season after surgery",
-      "description": "The Phillies made a move geared more toward the future on Friday evening, acquiring an injured reliever who is unlikely pitch in 2027. Right-hander Jordan Leasure was added to Philadelphias roster after being designated for assignment by the White So",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-trade-news-jordan-leasure-injury-tommy-john-surgery-tendered-non-tendered-roster-moves/",
-      "pubDate": "Fri, 20 Nov 2026 23:23:14 +0000",
-      "author": "Ty Daubert",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
-    },
-    {
       "title": "For a night, the Flyers defied their worst narratives",
       "description": "Travis Konecny, Jamie Drysdale, and the Flyers, with rumors spinning around them, turned in an effort that flew in the face of all the noise.",
       "link": "https://www.phillyvoice.com/flyers-defy-worst-narratives-travis-konecny-cam-york-rumors-nhl-senators-win/?utm_source=flyers&utm_medium=rss&utm_campaign=pv-site",
@@ -301,16 +281,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2025-03-18T020750Z_392776130_MT1USATODAY25699373_RTRMADP_3_MLB-SPRING-TRAI.JPG",
       "team": "phillies",
       "source": "PhillyVoice"
-    },
-    {
-      "title": "Kyle Schwarber wins second career Silver Slugger Award",
-      "description": "Its been quite a week for Kyle Schwarber. He was inducted into the Indiana University Athletics Hall of Fame over the weekend and won his second Silver Slugger Award. Schwarber was named the National League Silver Slugger Award winner at DH on Tuesda",
-      "link": "https://www.philliesnation.com/2026/11/kyle-schwarber-news-silver-slugger-2026-mlb/",
-      "pubDate": "Tue, 17 Nov 2026 23:56:19 +0000",
-      "author": "Destiny Lugardo",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
     },
     {
       "title": "What we know (or think we know) about the Phillies offseason plans",
@@ -371,6 +341,56 @@
       "thumbnail": null,
       "team": "sixers",
       "source": "SportsTalk Philly"
+    },
+    {
+      "title": "Sixers Bell Ringer: Sixers sputter late to get knocked out of the Cup",
+      "description": "Sixers Bell Ringer Season Standings:LeBron James \u2013 5VJ Edgecombe \u2013 4Jaylen Brown \u2013 3.5Tyrese Maxey \u2013 3.5Joel Embiid \u2013 3Kentavious Caldwell-Pope \u2013 1Anfernee Simons \u2013 1Dean Wade \u2013 1Adem Bona 1 For at least another half of a year, the Sixers have failed",
+      "link": "",
+      "pubDate": "2026-12-04T23:25:56-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "sixers",
+      "source": "Liberty Ballers"
+    },
+    {
+      "title": "Documenting every LeBron James play and decision during Sixers' NBA Cup loss",
+      "description": "In the interest of documenting the totality of LeBron James' impact, this is a complete log of his dominance in Friday's Sixers NBA Cup game in Atlanta.",
+      "link": "https://www.phillyvoice.com/sixers-vs-hawks-score-nba-cup-lebron-james-dunk-highlights-stats-joel-embiid-tyrese-maxey-vj-edgecombe-atl/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Sat, 05 Dec 2026 02:54:49 +0000",
+      "author": "Adam Aaronson",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-05T010527Z_1949032846_MT1USATODAY30512168_RTRMADP_3_NBA-PHILADELPH.JPG",
+      "team": "sixers",
+      "source": "PhillyVoice Sixers"
+    },
+    {
+      "title": "Sixers\u2019 offense goes ice cold in second half as Cup run ends with loss to Hawks",
+      "description": "The first taste of playoff-like basketball for this team is going to leave a sour taste in their mouth. The Sixers NBA Cup run has come to an end as they were defeated 107-98 by the Atlanta Hawks after falling apart in the fourth quarter Friday night",
+      "link": "",
+      "pubDate": "2026-12-04T21:41:36-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "sixers",
+      "source": "Liberty Ballers"
+    },
+    {
+      "title": "Have the Flyers\u2019 defensive pairings improved since Rasmus Ristolainen\u2019s return?",
+      "description": "The Flyers were looking better in parts of November, but then Rasmus Ristolainen was inserted into the top pair. We take a look at if that's been beneficial to other Flyer defensemen, and if that placement is really helping Philadelphia.",
+      "link": "https://www.broadstreethockey.com/post/have-the-flyers-defensive-pairings-improved-since-rasmus-ristolainens-return/",
+      "pubDate": "Sat, 05 Dec 2026 01:32:23 +0000",
+      "author": "Jason MacNeil",
+      "thumbnail": "https://www.broadstreethockey.com/wp-content/uploads/sites/12/2026/12/4S1A5183-300x200.jpg",
+      "team": "flyers",
+      "source": "Broad Street Hockey"
+    },
+    {
+      "title": "Sixers injury notes: Jaylen Brown, Dean Wade updates from Nick Nurse",
+      "description": "When will the Sixers get Jaylen Brown and Dean Wade back in game action? Neither player sounds too far away from returning.",
+      "link": "https://www.phillyvoice.com/sixers-news-analysis-76ers-injury-update-status-jaylen-brown-stats-dean-wade-nick-nurse-roster-depth-chart-atl/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Fri, 04 Dec 2026 23:38:53 +0000",
+      "author": "Adam Aaronson",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-11-24T012726Z_1014316594_MT1USATODAY30436469_RTRMADP_3_NBA-PORTLAND-T.JPG",
+      "team": "sixers",
+      "source": "PhillyVoice Sixers"
     },
     {
       "title": "Sixers-Hawks: NBA Cup Quarterfinal Game Discussion Thread",
@@ -713,26 +733,6 @@
       "source": "Broad Street Hockey"
     },
     {
-      "title": "Sixers Bell Ringer: VJ Maxx go off, Edwards, Bona, Fall play best minutes of the season",
-      "description": "Sixers Bell Ringer Season Standings:LeBron James \u2013 5VJ Edgecombe \u2013 4Jaylen Brown \u2013 3.5Tyrese Maxey \u2013 3.5Joel Embiid \u2013 3Kentavious Caldwell-Pope \u2013 1Anfernee Simons \u2013 1Dean Wade \u2013 1 What a ducking win. Down three starters and two key bench pieces, the ",
-      "link": "",
-      "pubDate": "2026-12-02T23:24:40-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "sixers",
-      "source": "Liberty Ballers"
-    },
-    {
-      "title": "What a ducking win! Down three starters, Sixers crush Jokic, Nuggets",
-      "description": "It is objectively hilarious that this was the game that\u2019ll help out the net rating. The shorthanded Sixers smoked the Denver Nuggets 119-103 Wednesday in a game that wasn\u2019t even that close. Tyrese Maxey was ticked off by Aaron Gordon early and had hi",
-      "link": "",
-      "pubDate": "2026-12-02T21:18:52-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "sixers",
-      "source": "Liberty Ballers"
-    },
-    {
       "title": "Tracking 2026-27 Sixers' buzzer-beaters, with a leaderboard and videos",
       "description": "Consider this your one-stop shop for videos and numbers detailing the Sixers' penchant for end-of-clock shot-making.",
       "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-highlights-buzzer-beaters-nba-lebron-james-tyrese-maxey-joel-embiid-jaylen-brown-vj-edgecombe/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
@@ -741,26 +741,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/110226_BullsSixers_ColleenClaggett-8310.jpg",
       "team": "sixers",
       "source": "PhillyVoice Sixers"
-    },
-    {
-      "title": "Rick Tocchet reveals plan to rebuild Porter Martone\u2019s confidence",
-      "description": "As noted during Wednesdays practice, the Philadelphia Flyers juggled a lot of wingers on all four lines, trying to find some smidgeon of chemistry with different combinations, and getting some players back on track. Trevor Zegras was with Denver Bark",
-      "link": "https://www.broadstreethockey.com/post/tocchet-says-martone-has-lost-his-confidence-hopes-new-line-can-get-him-back-on-track/",
-      "pubDate": "Thu, 03 Dec 2026 01:08:07 +0000",
-      "author": "Jason MacNeil",
-      "thumbnail": null,
-      "team": "flyers",
-      "source": "Broad Street Hockey"
-    },
-    {
-      "title": "What the Flyers must learn from the Matvei Michkov crisis",
-      "description": "When Matvei Michkov fell into Flyers general manager Danny Brieres lap in June 2023, it seemed like a gift from the heavens. A talented forward generally considered to be the second best player from that crop, and possibly one of the pieces in the fr",
-      "link": "https://www.broadstreethockey.com/post/what-flyers-should-learn-from-michkov-situation-to-make-things-easier-for-future-prospects/",
-      "pubDate": "Thu, 03 Dec 2026 00:05:18 +0000",
-      "author": "Jason MacNeil",
-      "thumbnail": null,
-      "team": "flyers",
-      "source": "Broad Street Hockey"
     },
     {
       "title": "Sixers' Nick Nurse named NBA Eastern Conference Coach of the Month",
@@ -783,16 +763,6 @@
       "source": "PHL Sports Nation"
     },
     {
-      "title": "Phillies \u2018not sure\u2019 of infield alignment after Gleyber Torres signing",
-      "description": "Phillies manager Don Mattingly called Bryson Stott when reports emerged that the Phillies are signing former New York Yankees and Detroit Tigers second baseman Gleyber Torres to a one-year contract. Second base is Stotts best and preferred position, ",
-      "link": "https://www.philliesnation.com/2026/12/philadelphia-phillies-news-offseason-mlb-bryson-stott-gleyber-torres-second-base-third-base-trea-turner/",
-      "pubDate": "Wed, 02 Dec 2026 16:02:13 +0000",
-      "author": "Destiny Lugardo",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
-    },
-    {
       "title": "Making sense of the Phillies' approach to 2027 and beyond as MLB lockout begins",
       "description": "The Phillies have chosen to zig, where many other contending baseball teams are zagging.",
       "link": "https://www.phillyvoice.com/phillies-mlb-trade-rumors-news-latest-roster-dave-dombrowski-2028-free-agent-class-contracts-nl-contenders/?utm_source=phillies&utm_medium=rss&utm_campaign=pv-site",
@@ -811,16 +781,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-02T020608Z_708245629_MT1USATODAY30490364_RTRMADP_3_NBA-MEMPHIS-GRI.JPG",
       "team": "sixers",
       "source": "PhillyVoice Sixers"
-    },
-    {
-      "title": "Why Phillies prospect Aidan Miller could end up \u2018playing a lot of different positions\u2019 in 2027",
-      "description": "Back in spring training, before the back injury that cost the top prospect most of his season, Phillies president of baseball operations Dave Dombrowski thought there was a chance that Aidan Miller would make the big-league club to open the 2026 seas",
-      "link": "https://www.philliesnation.com/2026/12/why-phillies-prospect-aidan-miller-could-end-up-playing-a-lot-of-different-positions-in-2027/",
-      "pubDate": "Wed, 02 Dec 2026 01:02:50 +0000",
-      "author": "Ty Daubert",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
     },
     {
       "title": "Phillies Sign Daulton Varsho",
@@ -933,16 +893,6 @@
       "source": "PhillyVoice"
     },
     {
-      "title": "Phillies reportedly agree to one-year deal with veteran outfielder Ram\u00f3n Laureano",
-      "description": "Former Athletics, Guardians, Braves, Orioles and Padres outfielder Ramon Laureano is the latest player to agree to a deal with the Phillies. The Phillies and Laureano are in agreement on a one-year contract, per Jon Heyman of the New York Post. The a",
-      "link": "https://www.philliesnation.com/2026/12/philadelphia-phillies-news-ramon-laureano-one-year-deal-mlb-offseason/",
-      "pubDate": "Tue, 01 Dec 2026 15:31:12 +0000",
-      "author": "Destiny Lugardo",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
-    },
-    {
       "title": "Are the Phillies changing their plans for Aidan Miller?",
       "description": "Earlier this offseason, it seemed like the Phillies' expected path toward upgrading their roster in 2027 circled around their top prospect Aidan Miller \u2014 an infielder who absolutely wrecked it in the Arizona Fall League.",
       "link": "https://www.phillyvoice.com/phillies-mlb-free-agent-rumors-prospect-aidan-miller-gleyber-torres-signing-daulton-varsho-news-analysis/?utm_source=phillies&utm_medium=rss&utm_campaign=pv-site",
@@ -973,16 +923,6 @@
       "source": "PHL Sports Nation"
     },
     {
-      "title": "Phillies add Gleyber Torres on another one-year deal",
-      "description": "The Phillies have added another bat to the lineup ahead of the expected lockout. Shortly after reports emerged that the Phillies are signing outfielder Daulton Varsho to a one-year, $12 million deal, Philadelphia has an agreement with infielder Gleyb",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-gleyber-torres-mlb-news-free-agent-offseason-mlb/",
-      "pubDate": "Mon, 30 Nov 2026 23:21:27 +0000",
-      "author": "Destiny Lugardo",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
-    },
-    {
       "title": "Report: Phillies sign outfielder Daulton Varsho to one-year deal",
       "description": "It might not be the splashy move Phillies fans have been hoping for, but the Phillies added a really good defensive outfielder Monday, via multiple reports.",
       "link": "https://www.phillyvoice.com/phillies-sign-outfielder-dalton-varsho-to-one-year-deal-justin-crawford-free-agency-news-rumors/?utm_source=phillies&utm_medium=rss&utm_campaign=pv-site",
@@ -1001,16 +941,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-09-15T011532Z_1440911551_MT1USATODAY29823094_RTRMADP_3_MLB-DETROIT-TI.JPG",
       "team": "phillies",
       "source": "PhillyVoice"
-    },
-    {
-      "title": "Phillies to sign Daulton Varsho, son of former interim manager, report says",
-      "description": "The son of a former Phillies player and interim manager who was named after Darren Daulton is heading to Philadelphia, according to a Monday report. Outfielder Daulton Varsho will sign a one-year deal with the Phillies, according to Matt Gelb of The ",
-      "link": "https://www.philliesnation.com/2026/11/phillies-to-sign-daulton-varsho-son-of-former-interim-manager-report-says/",
-      "pubDate": "Mon, 30 Nov 2026 21:51:37 +0000",
-      "author": "Ty Daubert",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
     },
     {
       "title": "Breaking down Ty Robinson's two monster plays vs. the Cowboys",
@@ -1071,16 +1001,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-09-05T233705Z_359504018_MT1USATODAY29751527_RTRMADP_3_MLB-ATLANTA-BRA.JPG",
       "team": "phillies",
       "source": "PhillyVoice"
-    },
-    {
-      "title": "Edmundo Sosa to sign multi-year deal with Minnesota Twins",
-      "description": "Edmundo Sosa has a new home. The former Phillies utility man is signing with the Minnesota Twins, per ESPNs Jeff Passan. The deal is for two years and $17.5 million, with incentives that could see him earn up to $21 million. Sosa can also opt out aft",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-edmundo-sosa-news-offseason-signing-minnesota-twins/",
-      "pubDate": "Sun, 29 Nov 2026 14:11:03 +0000",
-      "author": "Destiny Lugardo",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
     },
     {
       "title": "The Phillies lost another infielder, as fan favorite Edmundo Sosa reportedly signs with Twins",
@@ -1243,16 +1163,6 @@
       "source": "PhillyVoice Sixers"
     },
     {
-      "title": "LeBron James posts first triple-double, Tyrese Maxey dominates in Sixers' win over surging Heat",
-      "description": "Joel Embiid was unavailable and Jaylen Brown went down, but spectacular nights from LeBron James and Tyrese Maxey helped the Sixers snap the Heat's seven-game winning streak.",
-      "link": "https://www.phillyvoice.com/sixers-vs-heat-76ers-news-analysis-lebron-james-joel-embiid-status-update-tyrese-maxey-jaylen-brown-vj-edgecombe/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Thu, 26 Nov 2026 00:42:52 +0000",
-      "author": "Adam Aaronson",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-11-25T224803Z_709028080_MT1USATODAY30447650_RTRMADP_3_NBA-MIAMI-HEAT-.JPG",
-      "team": "sixers",
-      "source": "PhillyVoice Sixers"
-    },
-    {
       "title": "Report: Alec Bohm signs with Royals, leaving Phillies third base situation uncertain",
       "description": "After seven sometimes-turbulent seasons with the Phillies, third baseman Alec Bohm has reportedly found a new home.",
       "link": "https://www.phillyvoice.com/report-alec-bohm-phillies-signs-royals-mlb-free-agency-third-base-rumors-news-updates/?utm_source=phillies&utm_medium=rss&utm_campaign=pv-site",
@@ -1261,36 +1171,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-09-30T213339Z_1259586072_MT1USATODAY29961343_RTRMADP_3_MLB-WILDCARD-P.JPG",
       "team": "phillies",
       "source": "PhillyVoice"
-    },
-    {
-      "title": "What do the Sixers need this week to reach the NBA Cup Knockout Rounds?",
-      "description": "The Sixers do not control their own destiny en route to the NBA Cup Knockout Rounds. How can they make it out of Group Play?",
-      "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-nba-cup-scenarios-standings-group-b-knicks-cavaliers-heat-pacers-schedule-rumors/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Wed, 25 Nov 2026 18:55:41 +0000",
-      "author": "Adam Aaronson",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-10-31T003202Z_1435442565_MT1USATODAY30228968_RTRMADP_3_NBA-NEW-YORK-K.JPG",
-      "team": "sixers",
-      "source": "PhillyVoice Sixers"
-    },
-    {
-      "title": "Alec Bohm set to sign with Royals after seven seasons with Phillies, report says",
-      "description": "Infielder Alec Bohm\u2019s time with the Phillies is up after seven seasons. The former All-Star has agreed to a deal with the Kansas City Royals, MLB Network\u2019s Jon Morosi reported on Wednesday. Bohm, 30, batted .273 with a .735 OPS since debuting for the",
-      "link": "https://www.philliesnation.com/2026/11/alec-bohm-set-to-sign-with-royals-after-seven-seasons-with-phillies-report-says/",
-      "pubDate": "Wed, 25 Nov 2026 15:53:11 +0000",
-      "author": "Ty Daubert",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
-    },
-    {
-      "title": "Phillies miss out on Teruaki Sato",
-      "description": "Teruaki Sato, a two-time MVP in Nippon Professional Baseballs Central League, is heading to Chicago. ESPNs Jeff Passan reports that Sato is signing with the Chicago Cubs on a six-year, $120 million contract. He is expected to play a corner outfield s",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-teruaki-sato-dave-dombrowski-news-offseason-mlb/",
-      "pubDate": "Tue, 24 Nov 2026 15:42:33 +0000",
-      "author": "Destiny Lugardo",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
     },
     {
       "title": "Phillies, Tanner Banks avoid arbitration with one-year deal",
@@ -1311,26 +1191,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2024-08-03T174554Z_295924989_MT1USATODAY23902264_RTRMADP_3_FLOSPORTS-FLOHO.JPG",
       "team": "flyers",
       "source": "PhillyVoice Flyers"
-    },
-    {
-      "title": "Phillies agree with Rafael March\u00e1n, two others on 2027 contracts in series of moves at non-tender deadline",
-      "description": "In the wake of a renewed interest in shaking up the backup catcher role, the Phillies on Friday announced that their No. 2 backstop will remain with the club for the time being. Rafael March\u00e1n and the Phillies agreed to terms on a contract ahead of F",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-news-rafael-marchan-contract-2027-non-tender-deadline-orion-kerkering-brandon-marsh-tanner-banks/",
-      "pubDate": "Fri, 20 Nov 2026 23:54:20 +0000",
-      "author": "Nathan Ackerman",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
-    },
-    {
-      "title": "Phillies non-tender outfielder as part of a series of moves",
-      "description": "In a bit of a surprise, the Phillies have non-tendered outfielder Bryan De La Cruz. De La Cruz, a right-handed hitting platoon bat, was called up to the Phillies in July and batted .280 with a .762 OPS in 75 major league at-bats. De La Cruz was arbit",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-non-tender-mlb-bryan-de-la-cruz-outfielder/",
-      "pubDate": "Fri, 20 Nov 2026 23:17:57 +0000",
-      "author": "Destiny Lugardo",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
     },
     {
       "title": "The best the Flyers can do now is just give an honest effort \u2013 and answer",
