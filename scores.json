@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T23:31:24.151050+00:00",
+  "updated": "2026-12-06T04:31:31.214650+00:00",
   "scores": {
     "phillies": {
       "recent": [],
@@ -159,6 +159,18 @@
       "recent": [],
       "upcoming": [
         {
+          "date": "12/11",
+          "home": "PHI",
+          "away": "DET",
+          "homeLogo": "",
+          "awayLogo": "",
+          "league": "NBA",
+          "name": "Detroit Pistons at Philadelphia 76ers",
+          "shortName": "DET @ PHI",
+          "time": "7:00 PM ET",
+          "status": "scheduled"
+        },
+        {
           "date": "12/13",
           "home": "PHI",
           "away": "ORL",
@@ -216,18 +228,6 @@
           "name": "Houston Rockets at Philadelphia 76ers",
           "shortName": "HOU @ PHI",
           "time": "7:30 PM ET",
-          "status": "scheduled"
-        },
-        {
-          "date": "12/25",
-          "home": "LAL",
-          "away": "PHI",
-          "homeLogo": "",
-          "awayLogo": "",
-          "league": "NBA",
-          "name": "Philadelphia 76ers at Los Angeles Lakers",
-          "shortName": "PHI @ LAL",
-          "time": "5:00 PM ET",
           "status": "scheduled"
         }
       ]
