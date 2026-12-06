@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-06T14:00:51.114670+00:00",
-  "count": 168,
+  "updated": "2026-12-06T22:06:58.334866+00:00",
+  "count": 167,
   "articles": [
-    {
-      "title": "How Cardinals can make brutal NFL history if they lose by 10 points to Eagles",
-      "description": "If the Cardinals lose by double digits, it will make for quite the brutal NFL record.",
-      "link": "https://www.sportingnews.com/us/nfl/arizona-cardinals/news/how-cardinals-brutal-nfl-history-if-lose-10-points-eagles/7cdb5a56ce359219db8836af",
-      "pubDate": "Sat, 05 Dec 2026 17:36:09 +0000",
-      "author": "Sporting News",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Philly Sports Wire"
-    },
-    {
-      "title": "Game Preview at Cardinals: Six storylines to follow",
-      "description": "After a historic Thanksgiving comeback, can Joe Milton and the Eagles keep rolling against the Cardinals and their first-time starting quarterback?",
-      "link": "https://www.philadelphiaeagles.com/news/game-preview-eagles-at-cardinals-six-storylines-to-follow-2026-nfl-week-13-joe-milton-devonta-smith-zach-ertz-trey-mcbride",
-      "pubDate": "Sat, 05 Dec 2026 13:00:00 +0000",
-      "author": "Eagles.com",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Philly Sports Wire"
-    },
     {
       "title": "Full injury reports for Sixers-Nuggets on Wednesday",
       "description": "Nick Nurse called outside noise about Joel Embiid not having faced Nikola Joki\u0107 since Jan. 2024 \"a historical thing that has nothing to do with this season and what we\u2019re doing right now.\"",
@@ -63,6 +43,36 @@
       "source": "PhillyVoice Flyers"
     },
     {
+      "title": "On this date, 14 years ago, the Phillies traded for Ben Revere from the Twins",
+      "description": "The Phillies traded for Ben Revere, on this date, 14 years ago. Unfortunately for him, the ship at Citizens Bank Park was already sinking.",
+      "link": "https://thatballsouttahere.com/on-this-date-phillies-traded-for-ben-revere-from-twins?utm_source=RSS",
+      "pubDate": "Sun, 06 Dec 2026 16:44:26 +0000",
+      "author": "That Ball's Outta Here",
+      "thumbnail": null,
+      "team": "phillies",
+      "source": "Philly Sports Wire"
+    },
+    {
+      "title": "Eagles News: \u201cJoe Milton is the greatest football talent at the quarterback position I\u2019ve ever seen\u201d",
+      "description": "Welcome to The Linc, the daily Philadelphia Eagles news and links roundup at Bleeding Green Nation! Some pretty high praise here for Joe Milton from Derek Carr. It does seem like a lot of former NFL quarterbacks really enjoyed his Week 12 performance",
+      "link": "",
+      "pubDate": "2026-12-06T11:20:34-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "Travis Konecny and Matvei Michkov connection coming up big for Flyers",
+      "description": "The Flyers kicked off their road trip in Minnesota last night, facing off against a tough Wild team, and even though the evening ended for them in yet another one-goal loss their 14th of the season, a figure which feels almost unimaginable at this po",
+      "link": "https://www.broadstreethockey.com/post/travis-konecny-and-matvei-michkov-connection-coming-up-big-for-flyers/",
+      "pubDate": "Sun, 06 Dec 2026 15:10:51 +0000",
+      "author": "Madeline Campbell",
+      "thumbnail": null,
+      "team": "flyers",
+      "source": "Broad Street Hockey"
+    },
+    {
       "title": "Takeaways: Flyers\u2019 rally comes up short on the way to 14th one-goal loss of the season",
       "description": "The Flyers kicked off another quick road trip in Minnesota on Saturday night, and despite some quite positive stretches and a strong showing from their goaltender, the Flyers again saw their scoring game struggling to get off the ground. Missed oppor",
       "link": "https://www.broadstreethockey.com/post/takeaways-flyers-rally-comes-up-short-on-the-way-to-14th-one-goal-loss-of-the-season/",
@@ -81,36 +91,6 @@
       "thumbnail": null,
       "team": "flyers",
       "source": "Broad Street Hockey"
-    },
-    {
-      "title": "Sixers Notes: Maxey, 15th Man, Backup Center, Embiid",
-      "description": "Sixers guard Tyrese Maxey had perhaps his worst outing of the season in Friday\u2019s NBA Cup quarterfinal loss to Atlanta, but he has still put up All-Star numbers through his first 23 games this...",
-      "link": "https://www.hoopsrumors.com/2026/12/sixers-notes-maxey-15th-man-backup-center-embiid.html",
-      "pubDate": "Sat, 05 Dec 2026 21:15:50 +0000",
-      "author": "Hoops Rumors",
-      "thumbnail": null,
-      "team": "sixers",
-      "source": "Philly Sports Wire"
-    },
-    {
-      "title": "Eagles nominate Grant Calcaterra for the inaugural Paul J. Tagliabue Academic Excellence Award",
-      "description": "After being drafted by the Eagles in 2022, the SMU Mustang continued to pursue his Master\u2019s in Organizational Leadership, graduating in 2025.",
-      "link": "https://www.philadelphiaeagles.com/news/eagles-nominate-grant-calcaterra-for-the-inaugural-paul-j-tagliabue-academic-excellence-award",
-      "pubDate": "Sat, 05 Dec 2026 11:00:21 +0000",
-      "author": "Eagles.com",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Philly Sports Wire"
-    },
-    {
-      "title": "Hawks end Sixers' perfect run in clutch games, advance to NBA Cup semifinals",
-      "description": "The Hawks rode 18 fourth-quarter points from Aaron Wiggins to hand the Sixers their first loss of the season in a clutch game Friday night to advance to the NBA Cup semifinals.",
-      "link": "https://www.espn.com/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals",
-      "pubDate": "Sat, 05 Dec 2026 05:54:01 +0000",
-      "author": "ESPN",
-      "thumbnail": null,
-      "team": "sixers",
-      "source": "Philly Sports Wire"
     },
     {
       "title": "Kevin Weekes says Flyers teammates have been \u2018picking on\u2019 Matvei Michkov",
@@ -133,16 +113,6 @@
       "source": "Broad Street Hockey"
     },
     {
-      "title": "NFL, NFLPA announce investigation into Eagles\u2019 handling of Jalen Hurts\u2019 blood clot diagnosis",
-      "description": "The National Football League and the NFL Players Association officially issued a joint statement that they\u2019re launching an independent investigation into the Philadelphia Eagles\u2019 handling of Jalen Hurts\u2019 blood clot diagnosis. From the press release: ",
-      "link": "",
-      "pubDate": "2026-12-04T12:38:31-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
       "title": "Eagles mailbag: Can Joe Milton develop into a legitimate starting quarterback?",
       "description": "The Philadelphia Eagles are 4-7, but have a two-game winning streak and have a bit of a mini-bye coming off their thrilling comeback win on Thanksgiving over the Dallas Cowboys. Now feels like a good time to take some questions. This is Part II of a ",
       "link": "https://www.phillyvoice.com/eagles-mailbag-can-joe-milton-develop-into-legitimate-qb1-starting-quarterback/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
@@ -153,16 +123,6 @@
       "source": "PhillyVoice Eagles"
     },
     {
-      "title": "Eagles-Cowboys Thanksgiving: 15 winners, 1 loser, and 7 IDKs",
-      "description": "Truly a better late than never version of winners, losers, and I don\u2019t knows. But I couldn\u2019t not get these thoughts out of my head about the Philadelphia Eagles\u2019 epic comeback over the Dallas Cowboys on Thanksgiving. Sorry it\u2019s so late. WINNERS JOE M",
-      "link": "",
-      "pubDate": "2026-12-04T02:07:21-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
       "title": "The full Flyers, Matvei Michkov drama timeline",
       "description": "The Flyers' current noise problem around young star Matvei Michkov didn't happen overnight. There's a paper trail leading to it.",
       "link": "https://www.phillyvoice.com/flyers-matvei-michkov-drama-timeline-nhl-rumors-danny-briere-rick-tocchet-travis-konecny/?utm_source=flyers&utm_medium=rss&utm_campaign=pv-site",
@@ -171,16 +131,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-10-06T012117Z_1170932732_MT1USATODAY30008566_RTRMADP_3_NHL-PITTSBURGH.JPG",
       "team": "flyers",
       "source": "PhillyVoice Flyers"
-    },
-    {
-      "title": "Flyers vs. Islanders: How to watch, lineups, and gamethread",
-      "description": "The Philadelphia Flyers are hosting the New York Islanders on Thursday night because after all, theres actual hockey to be played and following this team isnt just the off-ice drama of a soap opera. We can watch the game. Puck drop:&#xA0;7:30 p.m.How",
-      "link": "https://www.broadstreethockey.com/post/flyers-vs-islanders-how-to-watch-lineups-and-gamethread-5/",
-      "pubDate": "Thu, 03 Dec 2026 21:00:00 +0000",
-      "author": "Thomas Williams",
-      "thumbnail": null,
-      "team": "flyers",
-      "source": "Broad Street Hockey"
     },
     {
       "title": "The Phillies sold out for nothing",
@@ -261,16 +211,6 @@
       "thumbnail": null,
       "team": "phillies",
       "source": "Phillies Nation"
-    },
-    {
-      "title": "Handing out 10 awards from the Eagles-Cowboys Thanksgiving game",
-      "description": "Credit the Eagles, they're not quitting, even when they ended up down big against Dallas on Thanksgiving.",
-      "link": "https://www.phillyvoice.com/handing-out-10-awards-eagles-cowboys-thanksgiving-game-2026/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Fri, 27 Nov 2026 04:26:09 +0000",
-      "author": "Jimmy Kempski",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-11-27T004006Z_835081534_MT1USATODAY30454329_RTRMADP_3_NFL-PHILADELPHI.JPG",
-      "team": "eagles",
-      "source": "PhillyVoice Eagles"
     },
     {
       "title": "Is a Trea Turner trade looming for the Phillies?",
@@ -393,6 +333,156 @@
       "source": "SportsTalk Philly"
     },
     {
+      "title": "Jeremiah Trotter Jr. ruled out of Eagles-Cardinals due to concussion",
+      "description": "The Eagles defense took a big hit in the first quarter on Sunday against the Cardinals when Jeremiah Trotter Jr. took a knee to the head that knocked him out. The LB was fortunately able to walk off the field, but it was a very scary moment. After be",
+      "link": "",
+      "pubDate": "2026-12-06T17:01:54-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "Eagles vs. Cardinals live chat",
+      "description": "The Philadelphia Eagles are back on the road for a Week 13 matchup against the Arizona Cardinals. The Eagles offense was actually exciting to watch last week against the Cowboys, and hopefully QB Joe Milton keeps things going on Sunday. If nothing el",
+      "link": "",
+      "pubDate": "2026-12-06T17:00:50-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "Eagles at Cardinals, Week 13: Live updates and open thread",
+      "description": "Follow along and chat Eagles-Cardinals as Philly aims for three wins in a row.",
+      "link": "https://www.phillyvoice.com/eagles-cardinals-week-13-live-updates-and-open-thread/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Sun, 06 Dec 2026 21:15:29 +0000",
+      "author": "Jimmy Kempski",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-11-08T195828Z_993925416_MT1USATODAY30321839_RTRMADP_3_NFL-NEW-YORK-GI.JPG",
+      "team": "eagles",
+      "source": "PhillyVoice Eagles"
+    },
+    {
+      "title": "Eagles vs. Cardinals: Live score updates, highlights, injury news",
+      "description": "After losing seven games in a row, the Philadelphia Eagles are trying to keep their very slim playoff hopes alive with a third straight win. The expectation is that it\u2019ll happen; they\u2019re favored on the road against an Arizona Cardinals team with a ra",
+      "link": "",
+      "pubDate": "2026-12-06T15:50:55-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "Eagles-Cardinals Week 13 inactives, with analysis",
+      "description": "The Philadelphia Eagles listed 18 players on their initial Wednesday injury report. Obviously, they have dealt with injuries all season. However, the Arizona Cardinals have had even worse injury luck this season, as almost all of their good players a",
+      "link": "https://www.phillyvoice.com/eagles-cardinals-week-13-inactives-analysis-devonta-smith/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Sun, 06 Dec 2026 19:46:45 +0000",
+      "author": "Jimmy Kempski",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/2022-10-12T024317Z_879506049_MT1USATODAY19217029_RTRMADP_3_NFL-PHILADELPHI.JPG",
+      "team": "eagles",
+      "source": "PhillyVoice Eagles"
+    },
+    {
+      "title": "DeVonta Smith ACTIVE for Eagles vs. Cardinals",
+      "description": "The Philadelphia Eagles officially announced the inactives list for their Week 13 game against the Arizona Cardinals. The big news is that DeVonta Smith is ACTIVE. Smitty was officially ruled questionable to play but reporting from Sunday morning sug",
+      "link": "",
+      "pubDate": "2026-12-06T14:41:10-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "Eagles at Cardinals Inactives",
+      "description": "WR DeVonta Smith is active against the Cardinals.",
+      "link": "https://www.philadelphiaeagles.com/news/eagles-at-cardinals-inactives-2026-nfl-week-13-devonta-smith",
+      "pubDate": "Sun, 06 Dec 2026 19:35:29 +0000",
+      "author": "Eagles.com",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Philly Sports Wire"
+    },
+    {
+      "title": "Eagles-Cardinals Week 13 prediction",
+      "description": "I think we might be overrating the Philadelphia Eagles. I didn\u2019t think that much would\u2019ve been possible to say after this team\u2019s 2-7 start. But after two straight wins, including an absolute thriller over the Dallas Cowboys, there is a renewed hope f",
+      "link": "",
+      "pubDate": "2026-12-06T13:28:14-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "NFL Week 13 Early Games Information and Discussion",
+      "description": "Week 13 will continue Sunday at 1:00 PM, with a few interesting matchups including the one-loss 49ers against the NFC East leader Giants. The Philadelphia Eagles will face the Cardinals in the late-game slot, so there\u2019s some times to some stress-free",
+      "link": "",
+      "pubDate": "2026-12-06T12:34:00-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "Phillies already have reason to be excited about Gleyber Torres after electric night in Venezuela",
+      "description": "Gleyber Torres' 4-for-5 night in with Leones del Caracas is a positive sign for the Philadelphia Phillies, who are surely monitoring their new signing during the lockout.",
+      "link": "https://thatballsouttahere.com/phillies-already-have-reason-excited-about-gleyber-torres-after-electric-night-venezuela?utm_source=RSS",
+      "pubDate": "Sun, 06 Dec 2026 17:24:38 +0000",
+      "author": "That Ball's Outta Here",
+      "thumbnail": null,
+      "team": "phillies",
+      "source": "Philly Sports Wire"
+    },
+    {
+      "title": "NFL Week 13 games: Eagles rooting guide",
+      "description": "The thirteenth weekend of the 2026 NFL season is here! Let\u2019s run through a Philadelphia Eagles-focused rooting guide for all of the Week 13 games. EAGLES GAME The 4-7 Eagles have a 0.6% chance of making the playoffs, according to FTN Fantasy. Their b",
+      "link": "",
+      "pubDate": "2026-12-06T12:13:22-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "Kellen Moore reunion thoughts",
+      "description": "I\u2019m continuing to look at potential coaching candidates in case the Eagles make changes after the season, and Kellen Moore is a tough one to judge. We have already seen him coordinate an Eagles offense that won the Super Bowl. We know he can work wit",
+      "link": "",
+      "pubDate": "2026-12-06T11:10:28-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "Eagles' DeVonta Smith injury update for Week 13 from NFL insider is a bit ominous",
+      "description": "This good news for the Eagles comes with an ominous outcome as well.",
+      "link": "https://www.sportingnews.com/us/nfl/philadelphia-eagles/news/eagles-devonta-smith-update-week-13-nfl-insider-bit-ominous/0137e5a43875afa42cb10c52",
+      "pubDate": "Sun, 06 Dec 2026 15:52:24 +0000",
+      "author": "Sporting News",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Philly Sports Wire"
+    },
+    {
+      "title": "DeVonta Smith update: Eagles wide receiver \u201clikely\u201d to play against Cardinals",
+      "description": "The Philadelphia Eagles are expected to have DeVonta Smith available to play against the Arizona Cardinals today. This much despite the fact Philly\u2019s top wide receiver was ruled questionable on the team\u2019s final injury report. That line about the flig",
+      "link": "",
+      "pubDate": "2026-12-06T10:33:53-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "With some help from LeBron James, Sixers' Adem Bona making progress",
+      "description": "\"It's my job to try to help him be in the right position,\" LeBron James said of Adem Bona on Friday night.",
+      "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-adem-bona-bio-stats-highlights-lebron-james-interview-nba-rumors-atl/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Sun, 06 Dec 2026 13:38:23 +0000",
+      "author": "Adam Aaronson",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/110226_BullsSixers_ColleenClaggett-8284.jpg",
+      "team": "sixers",
+      "source": "PhillyVoice Sixers"
+    },
+    {
       "title": "Week 13 non-Eagles rooting guide (and tank watch)",
       "description": "The Philadelphia Eagles are winners of two straight games. If you consider yourself a football purist, you're happy they won some games. If you were hoping that the Eagles would have a top 5 pick in a very good 2027 NFL Draft, then their last two res",
       "link": "https://www.phillyvoice.com/week-13-non-eagles-rooting-guide-and-tank-watch-giants-commanders-cowboys/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
@@ -403,6 +493,36 @@
       "source": "PhillyVoice Eagles"
     },
     {
+      "title": "Mexican Winter League tradition provides boost for Phillies depth starter",
+      "description": "Alan Rangel returns home to pitch for the Naranjeros de Hermosillo in the Mexican Winter League every offseason. This year is no different.",
+      "link": "https://thatballsouttahere.com/mexican-winter-league-tradition-provides-boost-phillies-depth-starter?utm_source=RSS",
+      "pubDate": "Sun, 06 Dec 2026 12:00:05 +0000",
+      "author": "That Ball's Outta Here",
+      "thumbnail": null,
+      "team": "phillies",
+      "source": "Philly Sports Wire"
+    },
+    {
+      "title": "Paul George calls out a courtside fan in Detroit for crossing the line with him",
+      "description": "Paul George got into a passionate scuffle with a fan at courtside in Detroit.",
+      "link": "https://www.sportingnews.com/us/nba/boston-celtics/news/paul-george-calls-out-courtside-fan-detroit-crossing-line/5ccb4a07dd23bbd7851d18de",
+      "pubDate": "Sun, 06 Dec 2026 06:19:44 +0000",
+      "author": "Sporting News",
+      "thumbnail": null,
+      "team": "sixers",
+      "source": "Philly Sports Wire"
+    },
+    {
+      "title": "Flyers place Dan Vladar on injured reserve",
+      "description": "The Flyers have also recalled Aleksei Kolosov to back up Joseph Woll in Vladar\u2019s absence.",
+      "link": "https://www.dailyfaceoff.com/news/dan-vladar-philadelphia-flyers-injured-reserve-lower-body-injury-aleksei-kolosov-recall-ahl-phantoms",
+      "pubDate": "Sun, 06 Dec 2026 03:39:09 +0000",
+      "author": "Daily Faceoff",
+      "thumbnail": null,
+      "team": "flyers",
+      "source": "Philly Sports Wire"
+    },
+    {
       "title": "Sixers will host the Detroit Pistons on Thursday after their NBA Cup losses",
       "description": "The Sixers and Detroit Pistons will now face off four times in the 2026-27 regular season.",
       "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-schedule-detroit-pistons-nba-cup-bracket-games-format-rumors/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
@@ -411,6 +531,16 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-11-05T012637Z_2064480917_MT1USATODAY30278878_RTRMADP_3_NBA-PHILADEL_UGy922N.JPG",
       "team": "sixers",
       "source": "PhillyVoice Sixers"
+    },
+    {
+      "title": "Flyers Place Dan Vladar On IR, Recall Aleksei Kolosov",
+      "description": "The Flyers saw netminder Daniel Vlada\u0159 get banged up in his last start Monday against the Maple Leafs, and he won\u2019t be back for another few games. The Flyers placed him on IR today \u2014 only...",
+      "link": "https://www.prohockeyrumors.com/2026/12/flyers-place-dan-vladar-on-ir-recall-aleksei-kolosov.html",
+      "pubDate": "Sun, 06 Dec 2026 02:33:52 +0000",
+      "author": "Pro Hockey Rumors",
+      "thumbnail": null,
+      "team": "flyers",
+      "source": "Philly Sports Wire"
     },
     {
       "title": "5 Eagles thoughts: Is Joe Milton's next step finding completions over the middle?",
@@ -431,56 +561,6 @@
       "thumbnail": null,
       "team": "phillies",
       "source": "Philly Sports Wire"
-    },
-    {
-      "title": "Blame Phillies\u2019 patience, not obstacles, for team\u2019s issues signing Japanese stars",
-      "description": "The Philadelphia Phillies have struck out on plenty of Japanese free agents in recent years, but according to Dave Dombrowski, they're still waiting for the perfect guy to come along.",
-      "link": "https://thatballsouttahere.com/patience-not-obstacles-has-prevented-the-phillies-from-signing-japanese-star?utm_source=RSS",
-      "pubDate": "Sat, 05 Dec 2026 22:00:00 +0000",
-      "author": "That Ball's Outta Here",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Philly Sports Wire"
-    },
-    {
-      "title": "Eagles roster news: 3 updates announced ahead of Cardinals game",
-      "description": "The Philadelphia Eagles officially announced three updates ahead of their Week 13 game against the Arizona Cardinals. Here\u2019s an overview: Note: teams are permitted to temporarily elevate up to two practice squad players per game. A player can be elev",
-      "link": "",
-      "pubDate": "2026-12-05T16:33:52-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
-      "title": "Eagles elevate A.J. Dillon, Mason Reiger for Sunday's game",
-      "description": "Running back Tank Bigsby will have to wait at least another week for his return.",
-      "link": "https://www.philadelphiaeagles.com/news/eagles-elevate-aj-dillon-mason-reiger-for-cardinals-game-2026-nfl-week-13",
-      "pubDate": "Sat, 05 Dec 2026 21:00:00 +0000",
-      "author": "Eagles.com",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Philly Sports Wire"
-    },
-    {
-      "title": "On this day, 48 years ago, the Phillies signed Pete Rose to the largest contract in baseball",
-      "description": "Pete \"Charlie Hustle\" Rose was no longer in his prime when he signed with the Phillies. But what he lacked in hitting, he made up for off the diamond.",
-      "link": "https://thatballsouttahere.com/on-this-day-phillies-signed-pete-rose-largest-contract-in-baseball?utm_source=RSS",
-      "pubDate": "Sat, 05 Dec 2026 20:28:53 +0000",
-      "author": "That Ball's Outta Here",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Philly Sports Wire"
-    },
-    {
-      "title": "Eagles News: Will Sean Mannion be back next season?",
-      "description": "Welcome to The Linc, the daily Philadelphia Eagles news and links roundup at Bleeding Green Nation! If Nick Sirianni is back in 2027, which remains to be seen, are the Eagles really going to try to sell another offensive coordinator change? They stru",
-      "link": "",
-      "pubDate": "2026-12-05T13:28:47-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
     },
     {
       "title": "How the Sixers plan to utilize their five days off after NBA Cup loss",
@@ -541,16 +621,6 @@
       "thumbnail": null,
       "team": "flyers",
       "source": "Broad Street Hockey"
-    },
-    {
-      "title": "Hawks, Spurs Advance To NBA Cup Semifinals",
-      "description": "Behind a stifling second-half defense and a huge fourth quarter from Aaron Wiggins, the Hawks beat the Sixers by a score of 107-98 on Friday to advance to the NBA Cup semifinals, writes Lauren...",
-      "link": "https://www.hoopsrumors.com/2026/12/hawks-spurs-advance-to-nba-cup-semifinals.html",
-      "pubDate": "Sat, 05 Dec 2026 05:41:37 +0000",
-      "author": "Hoops Rumors",
-      "thumbnail": null,
-      "team": "sixers",
-      "source": "Philly Sports Wire"
     },
     {
       "title": "Sixers Bell Ringer: Sixers sputter late to get knocked out of the Cup",
@@ -623,46 +693,6 @@
       "source": "PhillyVoice Eagles"
     },
     {
-      "title": "Eagles-Cardinals Final Injury Report: DeVonta Smith questionable",
-      "description": "The Philadelphia Eagles issued their third and final official injury report of the week on Friday in advance of their Week 13 game against the Arizona Cardinals. The Eagles ruled three players OUT: Dallas Goedert, Marcus Epps, and Jonathan Jones. Goe",
-      "link": "",
-      "pubDate": "2026-12-04T16:45:26-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
-      "title": "Eagles assistant coach reportedly leaving Philly",
-      "description": "Philadelphia Eagles senior offensive assistant/special projects for the head coach Jerrod Johnson is leaving Nick Sirianni\u2019s staff, according to a report from NFL insider Jonathan Jones (not to be confused with the Eagles cornerback of the same name)",
-      "link": "",
-      "pubDate": "2026-12-04T16:07:07-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
-      "title": "NFL Week 13 betting advice: Eagles-Cardinals pick and props",
-      "description": "Steve Maltepes, known as \u201cThe Philly Godfather,\u201d will impart his gambling wisdom on the Eagles and where the smart money is going on various pro football games each weekend this season. Maltepes is one of the nation\u2019s hottest sports betting experts w",
-      "link": "",
-      "pubDate": "2026-12-04T14:00:15-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
-      "title": "Eagles opposing player to stop, Week 13 edition",
-      "description": "The Arizona Cardinals are bad. That\u2019s no mystery. You do not want to be a team mired in murk like the Arizona Cardinals. They will be starting their fifth different quarterback in their last six games on Sunday when they host the suddenly surging Eag",
-      "link": "",
-      "pubDate": "2026-12-04T13:46:42-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
       "title": "NFLPA: Independent medical experts will review Jalen Hurts' medical treatment",
       "description": "The NFL and players' union agreed to have three \"independent medical experts\" review Eagles QB Jalen Hurts' blood clot diagnosis and handling of his situation.",
       "link": "https://www.phillyvoice.com/eagles-quarterback-jalen-hurts-nfl-nflpa-independent-medical-experts-review-investigation-injury/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
@@ -671,16 +701,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-10-04T204554Z_513659775_MT1USATODAY29999496_RTRMADP_3_NFL-LOS-ANGELES.JPG",
       "team": "eagles",
       "source": "PhillyVoice Eagles"
-    },
-    {
-      "title": "Eagles-Cardinals Game Preview: 5 questions and answers with the Week 13 enemy",
-      "description": "For the second week in a row, the Philadelphia Eagles are on the road. After being big betting underdogs to the Dallas Cowboys, they\u2019re now favored to beat the Arizona Cardinals. Can they live up to expectations? In order to preview this Week 13 batt",
-      "link": "",
-      "pubDate": "2026-12-04T12:07:00-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
     },
     {
       "title": "Eagles 2027 NFL Draft Prospect Highlight: Boubacar Traore",
@@ -711,16 +731,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/110226_BullsSixers_ColleenClaggett-4636.jpg",
       "team": "sixers",
       "source": "PhillyVoice Sixers"
-    },
-    {
-      "title": "Eagles News: Joe Milton\u2019s teammates are gushing about him",
-      "description": "Welcome to The Linc, the daily Philadelphia Eagles news and links roundup at Bleeding Green Nation! Despite the fact he hasn\u2019t been in Philly very long, Joe Milton\u2019s teammates seem to really like and respect him. Hard not to after that kind of showin",
-      "link": "",
-      "pubDate": "2026-12-04T10:50:24-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
     },
     {
       "title": "Eagles-Cardinals: Staff picks, betting odds, and more for Joe Milton Mania",
@@ -1251,26 +1261,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-11-26T212453Z_203512597_MT1USATODAY30452967_RTRMADP_3_NFL-PHILADELP_0tjCs26.JPG",
       "team": "eagles",
       "source": "PhillyVoice Eagles"
-    },
-    {
-      "title": "Game ball, three stars, and snap count analysis: Week 12, Eagles at Cowboys",
-      "description": "In their Week 12 win over the Dallas Cowboys the Philadelphia Eagles played 60 snaps on offense and 77 on defense. Let's just get right to the snap counts, some notes, and some special recognition.",
-      "link": "https://www.phillyvoice.com/game-ball-three-stars-and-snap-count-analysis-week-12-eagles-cowboys/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Fri, 27 Nov 2026 12:36:10 +0000",
-      "author": "Jimmy Kempski",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-11-27T001017Z_1259170440_MT1USATODAY30454649_RTRMADP_3_NFL-PHILADELPH.JPG",
-      "team": "eagles",
-      "source": "PhillyVoice Eagles"
-    },
-    {
-      "title": "Full injury reports for Sixers-Pacers on Friday",
-      "description": "Full injury reports for Sixers-Pacers on Friday",
-      "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-joel-embiid-update-jaylen-brown-injury-report-status-pacers-tyrese-haliburton-lebron-james-nba/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Thu, 26 Nov 2026 22:05:34 +0000",
-      "author": "Adam Aaronson",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-11-21T201301Z_737533654_MT1USATODAY30415007_RTRMADP_3_NBA-MILWAUKEE-B.JPG",
-      "team": "sixers",
-      "source": "PhillyVoice Sixers"
     },
     {
       "title": "Report: Alec Bohm signs with Royals, leaving Phillies third base situation uncertain",
