@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T03:51:33.914794+00:00",
-  "count": 160,
+  "updated": "2026-12-08T14:58:26.725833+00:00",
+  "count": 159,
   "articles": [
     {
       "title": "8 Strange Stats About This Weird Eagles Season",
@@ -41,6 +41,16 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-10-28T234042Z_487909328_MT1USATODAY30210071_RTRMADP_3_NHL-PHILADELPHI.JPG",
       "team": "flyers",
       "source": "PhillyVoice Flyers"
+    },
+    {
+      "title": "Sixers mailbag: When will Mike Gansey make a trade?",
+      "description": "When will the Sixers make their first trade of the season? Taking a guess there and discussing the good and bad of their early rotation.",
+      "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-mailbag-nba-trade-rumors-mike-gansey-nick-nurse-rotation-depth-chart/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Tue, 08 Dec 2026 13:41:03 +0000",
+      "author": "Adam Aaronson",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/060826_030_MikeGanseyPressConference_KevinBarrett.jpg",
+      "team": "sixers",
+      "source": "PhillyVoice Sixers"
     },
     {
       "title": "An update on Jalen Hurts' medical condition",
@@ -171,16 +181,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-03T004114Z_1981568310_MT1USATODAY30497894_RTRMADP_3_NBA-DENVER-NUG.JPG",
       "team": "sixers",
       "source": "PhillyVoice Sixers"
-    },
-    {
-      "title": "Mailbag: Is there any value in the Eagles winning games now vs. having a better draft position",
-      "description": "The Philadelphia Eagles are 4-7, but have a two-game winning streak and have a bit of a mini-bye coming off their thrilling comeback win on Thanksgiving over the Dallas Cowboys. Now feels like a good time to take some questions. This will be Part I o",
-      "link": "https://www.phillyvoice.com/mailbag-is-there-any-value-eagles-winning-games-now-vs-having-better-draft-position/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Wed, 02 Dec 2026 16:22:00 +0000",
-      "author": "Jimmy Kempski",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-11-26T234534Z_539996981_MT1USATODAY30453738_RTRMADP_3_NFL-PHILADELP_SXFOMES.JPG",
-      "team": "eagles",
-      "source": "PhillyVoice Eagles"
     },
     {
       "title": "What Should Eagles Fans Watch for in the Final Stretch of the 2026 Season?",
@@ -333,6 +333,56 @@
       "source": "SportsTalk Philly"
     },
     {
+      "title": "Ranking the Sixers most likely All-Star candidates this year",
+      "description": "NBA All-Star voting wont open for another few weeks, but its never too early to start looking ahead to the midseason proceedings. ESPNs Ben Golliver recently projected the All-Star teams from both conferences. Heres who he chose for the East: If the ",
+      "link": "",
+      "pubDate": "2026-12-08T09:43:36-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "sixers",
+      "source": "Liberty Ballers"
+    },
+    {
+      "title": "Eagles News: What happened to Philadelphia\u2019s defense?",
+      "description": "Welcome to The Linc, the daily Philadelphia Eagles news and links roundup at Bleeding Green Nation! The answer: a lot of things. Losing Nakobe Dean and Reed Blankenship hurt, not just because of their talent, but also because of their ability to get ",
+      "link": "",
+      "pubDate": "2026-12-08T09:20:18-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "Coming Up Short In the Desert. Cardinals Beat Eagles 39\u201338",
+      "description": "There was literally no chance that Cardinals first-time starter Kedon Slovis could throw for 309 yards and three touchdowns and [] The post Coming Up Short In the Desert. Cardinals Beat Eagles 39\u201338 appeared first on Philadelphia Sports Nation.",
+      "link": "https://phlsportsnation.com/2026/12/08/coming-up-short-in-the-desert-cardinals-beat-eagles-39-38/",
+      "pubDate": "Tue, 08 Dec 2026 13:58:14 +0000",
+      "author": "Michael Thomas Leibrandt",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "PHL Sports Nation"
+    },
+    {
+      "title": "How the Eagles can still make the playoffs",
+      "description": "Three of the Eagles' losses this season, including their Week 13 implosion against the Cardinals, have been by an combined seven total points.",
+      "link": "https://www.phillyvoice.com/can-eagles-still-make-playoffs-scenarios-nfc-east-wild-card-giants-cowboys-commanders-rams-seahawks/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Tue, 08 Dec 2026 13:25:32 +0000",
+      "author": "Evan Macy",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-07T011105Z_1038793968_MT1USATODAY30533997_RTRMADP_3_PHILADELPHIA-E.JPG",
+      "team": "eagles",
+      "source": "PhillyVoice Eagles"
+    },
+    {
+      "title": "Jalen Hurts reportedly receiving consultation from Philadelphia-based law firm",
+      "description": "Jalen Hurts is \u201creceiving consultation from a Philadelphia-based law firm\u201d as it relates to the situation regarding his season-ending blood clots, according to reporting from ESPN\u2019s Tim McManus. (Good article, you should check out the entire thing.) ",
+      "link": "",
+      "pubDate": "2026-12-08T08:01:43-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
       "title": "Eagles-Cardinals Film Review: Pathetically conservative offense at the very end",
       "description": "The Eagles scored 38 points (including a defensive touchdown) and still lost. To the Arizona Cardinals! The offense had real rhythm for long stretches. The run game produced 127 yards on 24 carries, and Joe Milton found ways to make plays both from t",
       "link": "",
@@ -387,26 +437,6 @@
       "description": "If you\u2019re of the mind that the Philadelphia Eagles losing games is more helpful for their long-term outlook than trying to make an unlikely playoff push in the short-term, Sunday\u2019s loss to the Arizona Cardinals was for you! The updated 2027 NFL Draft",
       "link": "",
       "pubDate": "2026-12-07T12:27:41-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
-      "title": "NFL Mock Draft 2027: Eagles 7-round simulation, Version 4.0",
-      "description": "After the Eagles\u2019 loss to the Arizona Cardinals, all the good vibes have evaporated and we\u2019re back to 2027 NFL Draft watch. The quarterback and head coach questions looms large over the offseason direction, but here\u2019s a look at one possible draft out",
-      "link": "",
-      "pubDate": "2026-12-07T11:54:14-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
-      "title": "Kellen Moore reunion thoughts",
-      "description": "I\u2019m continuing to look at potential coaching candidates in case the Eagles make changes after the season, and Kellen Moore is a tough one to judge. We have already seen him coordinate an Eagles offense that won the Super Bowl. We know he can work wit",
-      "link": "",
-      "pubDate": "2026-12-07T11:45:28-05:00",
       "author": "",
       "thumbnail": null,
       "team": "eagles",
@@ -863,16 +893,6 @@
       "source": "PHL Sports Nation"
     },
     {
-      "title": "When will the Sixers fill their last roster spot?",
-      "description": "The Sixers primary mission for the first month-and-a-half of this season was survival. They needed to avoid any landmines that could derail their would-be superteam before it ever got off the ground. Theyve accomplished that goal and then some, net r",
-      "link": "",
-      "pubDate": "2026-12-03T14:02:47-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "sixers",
-      "source": "Liberty Ballers"
-    },
-    {
       "title": "What's left for the Phillies to do, when offseason finally resumes?",
       "description": "Eventually, the players and the owners will reach an agreement and Dave Dombrowski's front office will resume forming a Phillies roster for the upcoming season. How much work is left to be done?",
       "link": "https://www.phillyvoice.com/phillies-mlb-free-agent-trade-rumors-news-analysis-offseason-dave-dombrowski-aidan-miller-utilityman/?utm_source=phillies&utm_medium=rss&utm_campaign=pv-site",
@@ -981,16 +1001,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-09-27T213141Z_1516134694_MT1USATODAY29935668_RTRMADP_3_MLB-LOS-ANGELE.JPG",
       "team": "phillies",
       "source": "PhillyVoice"
-    },
-    {
-      "title": "Eagles power ranking roundup: Week 13",
-      "description": "Are power rankings completely dumb and meaningless? Yes. Yes, they are. However, personally speaking, whenever I see them, I click. And now that I've sucked you in with promises of many power rankings, you'll read it and like it. Here's where people ",
-      "link": "https://www.phillyvoice.com/eagles-power-ranking-roundup-week-13-2026/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Tue, 01 Dec 2026 17:45:41 +0000",
-      "author": "Jimmy Kempski",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-11-26T194625Z_882561253_MT1USATODAY30452424_RTRMADP_3_NFL-PHILADELPHI.JPG",
-      "team": "eagles",
-      "source": "PhillyVoice Eagles"
     },
     {
       "title": "RECAP: Eagles Win on Thanksgiving in the Best Possible Fashion Over Dallas Cowboys, 39-38",
@@ -1103,16 +1113,6 @@
       "source": "PhillyVoice Sixers"
     },
     {
-      "title": "How Modern Training Methods Reshape Diamond Sports",
-      "description": "Modern baseball and softball training combines focused instruction, specialized gear, and measurable feedback. Players can now review swing speed, contact [] The post How Modern Training Methods Reshape Diamond Sports appeared first on Philadelphia S",
-      "link": "https://phlsportsnation.com/2026/11/30/how-modern-training-methods-reshape-diamond-sports/",
-      "pubDate": "Mon, 30 Nov 2026 17:00:00 +0000",
-      "author": "PHLSportsNation",
-      "thumbnail": null,
-      "team": "general",
-      "source": "PHL Sports Nation"
-    },
-    {
       "title": "5 Sixers thoughts: Joel Embiid boosting Anfernee Simons' production and more",
       "description": "Kicking off another week of Sixers basketball with a smattering of notes, from Joel Embiid to the G League.",
       "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-joel-embiid-anfernee-simons-dean-wade-dominick-barlow-justin-edwards-jameer-nelson-jr/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
@@ -1169,16 +1169,6 @@
       "pubDate": "Sat, 28 Nov 2026 19:33:05 +0000",
       "author": "Adam Aaronson",
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-11-24T000445Z_376316147_MT1USATODAY30435301_RTRMADP_3_NBA-PORTLAND-TR.JPG",
-      "team": "sixers",
-      "source": "PhillyVoice Sixers"
-    },
-    {
-      "title": "Date and time of Sixers' NBA Cup quarterfinal matchup with Hawks",
-      "description": "The Sixers lost all four games they played against the Atlanta Hawks a season ago. Now, the stakes are a bit higher.",
-      "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-nba-cup-rules-format-prizes-bracket-games-date-time-atlanta-hawks-rumors/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Sat, 28 Nov 2026 13:27:55 +0000",
-      "author": "Adam Aaronson",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-03-08T023352Z_1862285169_MT1USATODAY28434247_RTRMADP_3_NBA-PHILADELPH.JPG",
       "team": "sixers",
       "source": "PhillyVoice Sixers"
     },
