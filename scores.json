@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:58:26.725833+00:00",
+  "updated": "2026-12-09T01:07:37.838775+00:00",
   "scores": {
     "phillies": {
       "recent": [],
@@ -224,18 +224,6 @@
       "recent": [],
       "upcoming": [
         {
-          "date": "12/9",
-          "home": "PIT",
-          "away": "CHI",
-          "homeLogo": "",
-          "awayLogo": "",
-          "league": "NHL",
-          "name": "Chicago Blackhawks at Pittsburgh Penguins",
-          "shortName": "CHI @ PIT",
-          "time": "7:30 PM ET",
-          "status": "scheduled"
-        },
-        {
           "date": "12/11",
           "home": "WPG",
           "away": "CHI",
@@ -293,6 +281,18 @@
           "name": "Philadelphia Flyers at Chicago Blackhawks",
           "shortName": "PHI @ CHI",
           "time": "3:00 PM ET",
+          "status": "scheduled"
+        },
+        {
+          "date": "12/30",
+          "home": "CHI",
+          "away": "VGK",
+          "homeLogo": "",
+          "awayLogo": "",
+          "league": "NHL",
+          "name": "Vegas Golden Knights at Chicago Blackhawks",
+          "shortName": "VGK @ CHI",
+          "time": "8:00 PM ET",
           "status": "scheduled"
         }
       ]
