@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T19:01:09.895200+00:00",
-  "count": 160,
+  "updated": "2026-12-13T08:15:02.911440+00:00",
+  "count": 161,
   "articles": [
     {
       "title": "8 Strange Stats About This Weird Eagles 2026 Season",
@@ -11,16 +11,6 @@
       "thumbnail": null,
       "team": "eagles",
       "source": "PHL Sports Nation"
-    },
-    {
-      "title": "How much of an actual concern is the Sixers mediocre net rating?",
-      "description": "The Sixers currently have a two-game lead for the best record in the Eastern Conference, much to the chagrin of calculator nerds everywhere. Between their penchant for pulling out clutch wins and a few blowout losses\u2014including a 38-point short-handed",
-      "link": "",
-      "pubDate": "2026-12-09T09:58:15-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "sixers",
-      "source": "Liberty Ballers"
     },
     {
       "title": "The Eagles have a strange habit of run defense meltdowns",
@@ -61,6 +51,16 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-10-28T234042Z_487909328_MT1USATODAY30210071_RTRMADP_3_NHL-PHILADELPHI.JPG",
       "team": "flyers",
       "source": "PhillyVoice Flyers"
+    },
+    {
+      "title": "Sixers' season-worst swoon continues with lifeless performance vs. Magic",
+      "description": "For the first time all season, the Sixers have lost three straight games. And for the first time all season, the Sixers look lost.",
+      "link": "https://www.phillyvoice.com/sixers-magic-76ers-news-analysis-score-lebron-james-tyrese-maxey-dominick-barlow-injury-anfernee-simons/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Sun, 13 Dec 2026 03:17:20 +0000",
+      "author": "Adam Aaronson",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-13T013635Z_1588965242_MT1USATODAY30577309_RTRMADP_3_NBA-ORLANDO-MA.JPG",
+      "team": "sixers",
+      "source": "PhillyVoice Sixers"
     },
     {
       "title": "Sixers need to find way to bounce back against Magic",
@@ -361,6 +361,26 @@
       "thumbnail": null,
       "team": "sixers",
       "source": "SportsTalk Philly"
+    },
+    {
+      "title": "Sixers-Magic: Game Discussion Thread",
+      "description": "Game Details When: Saturday, December 12, 7:30 pm ETWhere: Xfinity Mobile Arena, Philadelphia, PAWatch: NBC Sports PhiladelphiaRadio: 97.5 The FanaticFollow: @LibertyBallers",
+      "link": "",
+      "pubDate": "2026-12-12T19:00:00-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "sixers",
+      "source": "Liberty Ballers"
+    },
+    {
+      "title": "Eagles roster news: 4 updates announced ahead of Colts game",
+      "description": "The Philadelphia Eagles officially announced four updates ahead of their Week 14 game against the Indianapolis Colts. Here\u2019s an overview: Note: teams are permitted to temporarily elevate up to two practice squad players per game. A player can be elev",
+      "link": "",
+      "pubDate": "2026-12-12T18:46:41-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
     },
     {
       "title": "Eagles News: Joe Milton says \u201cif they want me here, I\u2019m here to stay\u201d",
@@ -1131,16 +1151,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/USATSI_25572150.jpg",
       "team": "phillies",
       "source": "PhillyVoice"
-    },
-    {
-      "title": "Full injury reports for Sixers-Grizzlies on Tuesday",
-      "description": "Sixers head coach Nick Nurse foreshadowed the Sixers' plan for their latest back-to-back after Monday morning's practice.",
-      "link": "https://www.phillyvoice.com/sixers-vs-grizzlies-injury-report-lebron-james-status-joel-embiid-jaylen-brown-nuggets-jokic-nick-nurse-nba-rumors/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Tue, 01 Dec 2026 14:17:53 +0000",
-      "author": "Adam Aaronson",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-11-28T004855Z_292368549_MT1USATODAY30460408_RTRMADP_3_NBA-PHILADELPHI.JPG",
-      "team": "sixers",
-      "source": "PhillyVoice Sixers"
     },
     {
       "title": "Phillies add Gleyber Torres on another one-year deal",
