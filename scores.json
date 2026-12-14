@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T08:15:02.911440+00:00",
+  "updated": "2026-12-14T00:14:56.680750+00:00",
   "scores": {
     "phillies": {
       "recent": [],
@@ -81,18 +81,6 @@
     "eagles": {
       "recent": [],
       "upcoming": [
-        {
-          "date": "12/13",
-          "home": "PHI",
-          "away": "IND",
-          "homeLogo": "",
-          "awayLogo": "",
-          "league": "NFL",
-          "name": "Indianapolis Colts at Philadelphia Eagles",
-          "shortName": "IND @ PHI",
-          "time": "1:00 PM ET",
-          "status": "scheduled"
-        },
         {
           "date": "12/19",
           "home": "PHI",
