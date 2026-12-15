@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-14T14:58:41.958572+00:00",
-  "count": 163,
+  "updated": "2026-12-15T11:48:49.442827+00:00",
+  "count": 165,
   "articles": [
+    {
+      "title": "Report: Jaylen Brown, Dean Wade expected back Thursday vs. Mavericks",
+      "description": "The Sixers are hoping to snap a season-worst three-game losing streak Monday night against the Paolo Banchero- and Franz Wagner-less Orlando Magic. (If they cant, this website will be on fire at roughly 9 p.m. ET.) But regardless of what happens agai",
+      "link": "",
+      "pubDate": "2026-12-14T16:02:23-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "sixers",
+      "source": "Liberty Ballers"
+    },
+    {
+      "title": "The Eagles have become so bad, even they can't believe it",
+      "description": "After consecutive losses to teams with worse records than them, the Eagles aren't just bad \u2013 they're stunned by it.",
+      "link": "https://www.phillyvoice.com/eagles-bad-colts-loss-week-14-nfl-worst-team-saquon-barkley-devonta-smith/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Mon, 14 Dec 2026 15:47:09 +0000",
+      "author": "Geoff Mosher",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-13T195444Z_719876439_MT1USATODAY30583193_RTRMADP_3_NFL-INDIANAPOLI.JPG",
+      "team": "eagles",
+      "source": "PhillyVoice Eagles"
+    },
     {
       "title": "The Eagles have a strange habit of run defense meltdowns",
       "description": "For the third time in Vic Fangio's three seasons as defensive coordinator, the Eagles have allowed more than 150 rushing yards in consecutive games. Jonathan Taylor is up next.",
@@ -11,16 +31,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-06T215606Z_102753043_MT1USATODAY30533037_RTRMADP_3_NFL-PHILADELP_N2khySj.JPG",
       "team": "eagles",
       "source": "PhillyVoice Eagles"
-    },
-    {
-      "title": "Full injury reports for Sixers-Nuggets on Wednesday",
-      "description": "Nick Nurse called outside noise about Joel Embiid not having faced Nikola Joki\u0107 since Jan. 2024 \"a historical thing that has nothing to do with this season and what we\u2019re doing right now.\"",
-      "link": "https://www.phillyvoice.com/sixers-vs-nuggets-injury-report-lebron-james-status-joel-embiid-vs-jokic-jaylen-brown-nuggets-nick-nurse-nba-rumors/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Wed, 02 Dec 2026 18:06:26 +0000",
-      "author": "Adam Aaronson",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2025-02-04T090338Z_1032902268_MT1USATODAY25334925_RTRMADP_3_NBA-DENVER-NUG.JPG",
-      "team": "sixers",
-      "source": "PhillyVoice Sixers"
     },
     {
       "title": "The Flyers are the worst thing to be in hockey: 'soft'",
@@ -33,6 +43,36 @@
       "source": "PhillyVoice Flyers"
     },
     {
+      "title": "Report: Eagles' medical chief Arsh Dhanota takes leave from team",
+      "description": "Dhanota has taken a personal leave from the Eagles as an NFL and NFLPA-led investigation into Jalen Hurts' blood clot diagnosis proceeds.",
+      "link": "https://www.phillyvoice.com/arsh-dhanota-personal-leave-eagles-report-jalen-hurts-blood-clot-investigation-nfl/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Mon, 14 Dec 2026 23:52:20 +0000",
+      "author": "Nick Tricome",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-06T210853Z_1420417299_MT1USATODAY30545343_RTRMADP_3_NFL-PHILADELPH.JPG",
+      "team": "eagles",
+      "source": "PhillyVoice Eagles"
+    },
+    {
+      "title": "Report: Jaylen Brown and Dean Wade targeting returns Thursday; Sixers active in trade market",
+      "description": "Jaylen Brown and Dean Wade have been sidelined since Nov. 25, but could be back soon. Plus, reporting on the Sixers' trade ambitions.",
+      "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-jaylen-brown-dean-wade-update-nba-trade-rumors-depth-chart/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Mon, 14 Dec 2026 20:46:28 +0000",
+      "author": "Adam Aaronson",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-11-15T190421Z_1997172940_MT1USATODAY30359056_RTRMADP_3_NBA-INDIANA-PA.JPG",
+      "team": "sixers",
+      "source": "PhillyVoice Sixers"
+    },
+    {
+      "title": "Eagles News: \u201cIt\u2019s fair to wonder about Nick Sirianni\u2019s future\u201d",
+      "description": "Welcome to The Linc, the daily Philadelphia Eagles news and links roundup at Bleeding Green Nation! Based on what I\u2019ve heard, I don\u2019t think the Eagles want to fire Nick Sirianni. I don\u2019t think Jeffrey Lurie wants to pay him in addition to another hea",
+      "link": "",
+      "pubDate": "2026-12-14T12:13:12-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
       "title": "Sixers aim to break three-game losing streak vs. Magic",
       "description": "The Sixers are in their worst stretch of the season so far. With a rough loss to the Hawks and two heavy defeats against the shorthanded Pistons and an average Magic team, the Sixers have lost three straight games. It\u2019s their first real taste of adve",
       "link": "",
@@ -43,46 +83,6 @@
       "source": "Liberty Ballers"
     },
     {
-      "title": "Eagles players defend Nick Sirianni after losing to the Colts",
-      "description": "The Eagles suffered yet another embarrassing loss on Sunday, this time to the Colts \u2014 one of the worst and more dysfunctional teams in the NFL. After the game, several players spoke to reporters and threw their support behind head coach Nick Sirianni",
-      "link": "",
-      "pubDate": "2026-12-13T21:55:27-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
-      "title": "NFL Draft order: Eagles move up two spots",
-      "description": "The Philadelphia Eagles lost a must-lose game to the Indianapolis Colts on Sunday. Success! At least, that\u2019s one way to rationalize an embarrassing effort where the Birds got shut out at home by one of the worst teams in the NFL. Seriously, though, i",
-      "link": "",
-      "pubDate": "2026-12-13T20:37:45-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
-      "title": "Eagles 2027 first-round pick tracker",
-      "description": "The Philadelphia Eagles currently have two first-round picks in the 2027 NFL Draft: their own and the Jacksonville Jaguars\u2019 via the Jordan Davis trade. As we\u2019ve done here at Bleeding Green Nation in the past when the Birds held multiple first-round p",
-      "link": "",
-      "pubDate": "2026-12-13T20:12:20-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
-      "title": "10 Eagles things I think I think following humiliating shutout loss to Colts",
-      "description": "What an embarrassing performance by the Philadelphia Eagles. The Eagles were lifeless in all three phases of the game in a shutout loss to the Indianapolis Colts \u2014 easily the worst performance by this team in the Nick Sirianni era. The only offense t",
-      "link": "",
-      "pubDate": "2026-12-13T19:22:50-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
       "title": "Jaylen Brown and Dean Wade ruled out for their eighth straight game",
       "description": "Reinforcements are not on the way to help the Sixers breakout of this slump. Philadelphia released their injury report for the second part of a home-and-home with the Orlando Magic and have ruled out Jaylen Brown and Dean Wade for the eight game in a",
       "link": "",
@@ -91,16 +91,6 @@
       "thumbnail": null,
       "team": "sixers",
       "source": "Liberty Ballers"
-    },
-    {
-      "title": "Eagles-Colts final score: Nick Sirianni\u2019s squad shut out by one of the worst teams in the NFL",
-      "description": "The Philadelphia Eagles are 4-9 after losing to the Indianapolis Colts on Sunday. Final score: 27 to 0. Well, you can\u2019t really say that the players were playing hard for Nick Sirianni in this one. The Birds got flat out dominated in Shane Steichen\u2019s ",
-      "link": "",
-      "pubDate": "2026-12-13T16:38:35-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
     },
     {
       "title": "Eagles Week 14 Stock watch: Wide receivers come up empty, Jalen Carter fills stat sheet",
@@ -127,16 +117,6 @@
       "description": "One-quarter of the way into the 2026-27 NBA season, the Sixers have finally hit their first real stretch of adversity. Back-to-back beatdowns at the hands of short-handed Eastern Conference playoff hopefuls has them back on full fraud alert, especial",
       "link": "",
       "pubDate": "2026-12-13T08:59:08-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "sixers",
-      "source": "Liberty Ballers"
-    },
-    {
-      "title": "Sixers need to find way to bounce back against Magic",
-      "description": "Well, that wasn\u2019t exactly the return you\u2019d hope for from the Sixers after their five-day break. They went into the break with a disappointing loss to Atlanta, then Thursday\u2019s loss was probably the lowest point of the team\u2019s performance this season so",
-      "link": "",
-      "pubDate": "2026-12-12T07:00:00-05:00",
       "author": "",
       "thumbnail": null,
       "team": "sixers",
@@ -201,16 +181,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/060826_030_MikeGanseyPressConference_KevinBarrett.jpg",
       "team": "sixers",
       "source": "PhillyVoice Sixers"
-    },
-    {
-      "title": "An update on Jalen Hurts' medical condition",
-      "description": "It has been a while since there have been any public updates on Jalen Hurts' medical condition. On Monday, Hurts' agent, Nicole Lynn, released a brief statement on his blood clots via social media.",
-      "link": "https://www.phillyvoice.com/update-jalen-hurts-medical-condition-blood-clots/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Mon, 07 Dec 2026 22:45:20 +0000",
-      "author": "Jimmy Kempski",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-10-05T152347Z_24379493_MT1USATODAY30004956_RTRMADP_3_NFL-LOS-ANGELES-.JPG",
-      "team": "eagles",
-      "source": "PhillyVoice Eagles"
     },
     {
       "title": "'He's got everything': VJ Edgecombe has convinced the Sixers he is 'the future of this organization'",
@@ -393,6 +363,186 @@
       "source": "SportsTalk Philly"
     },
     {
+      "title": "Matvei Michkov, Flyers got mean against Florida, and held on for a win",
+      "description": "Of course it wasn't pretty by the end, but the Flyers skated with an edge, and stuck together.",
+      "link": "https://www.phillyvoice.com/flyers-panthers-matvei-michkov-brad-marchand-fued-trevor-zegras-goal-highlights-nhl/?utm_source=flyers&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Tue, 15 Dec 2026 04:10:49 +0000",
+      "author": "Nick Tricome",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-15T003443Z_285922536_MT1USATODAY30590952_RTRMADP_3_NHL-FLORIDA-PAN.JPG",
+      "team": "flyers",
+      "source": "PhillyVoice Flyers"
+    },
+    {
+      "title": "Sixers Bell Ringer: Magic put on a clinic in demolition of Sixers",
+      "description": "Sixers Bell Ringer Season Standings:LeBron James \u2013 6VJ Edgecombe \u2013 4Jaylen Brown \u2013 3.5Tyrese Maxey \u2013 3.5Joel Embiid \u2013 3Dominick Barlow \u2013 2Adem Bona \u2013 1Kentavious Caldwell-Pope \u2013 1Anfernee Simons \u2013 1Dean Wade \u2013 1 The Sixers traveled to Orlando on Tues",
+      "link": "",
+      "pubDate": "2026-12-14T22:07:15-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "sixers",
+      "source": "Liberty Ballers"
+    },
+    {
+      "title": "Where\u2019s the pride? Sixers get waxed by Magic again",
+      "description": "Even when it seemed like things couldn\u2019t worse, they did. For the second time in three days, the Philadelphia 76ers\u2019 horrific effort was met with a crushing 133-101 defeat at the hands of the Orlando Magic. It is their fourth loss in a row. Jaylen Br",
+      "link": "",
+      "pubDate": "2026-12-14T21:27:08-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "sixers",
+      "source": "Liberty Ballers"
+    },
+    {
+      "title": "Sixers stage an embarrassing defensive showing, drop fourth straight game",
+      "description": "Franz Wagner and Paolo Banchero were unavailable for the Orlando Magic, but the Sixers' defense on Monday still might have reached rock bottom.",
+      "link": "https://www.phillyvoice.com/sixers-vs-magic-76ers-news-analysis-nick-nurse-lebron-james-tyrese-maxey-joel-embiid-nba-rumors-scores/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Tue, 15 Dec 2026 02:26:50 +0000",
+      "author": "Adam Aaronson",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-15T004126Z_1169963260_MT1USATODAY30591222_RTRMADP_3_NBA-PHILADELPH.JPG",
+      "team": "sixers",
+      "source": "PhillyVoice Sixers"
+    },
+    {
+      "title": "Sixers-Magic: Game Discussion Thread",
+      "description": "Game Details When:Monday, December 14, 7:00 p.m. ETWhere:Kia Center, Orlando, FLWatch:NBCSP+/PCK-PHI, PeacockRadio:97.5 The FanaticFollow:@LibertyBallers",
+      "link": "",
+      "pubDate": "2026-12-14T18:30:00-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "sixers",
+      "source": "Liberty Ballers"
+    },
+    {
+      "title": "Eagles-Colts Film Review: This offensive coaching staff can\u2019t come back next season",
+      "description": "I\u2019m not sure what else to say. I\u2019ve been moaning all year! The Eagles were shut out 27-0 by the Colts, finished with 168 yards and nine first downs, and went 0-for-8 on third down. They did not score a touchdown, did not convert a fourth down, or sco",
+      "link": "",
+      "pubDate": "2026-12-14T17:57:34-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "NFL insider changes tune on Nick Sirianni\u2019s job security",
+      "description": "Is Nick Sirianni going to be the Philadelphia Eagles\u2019 head coach in 2027? That\u2019s the big question right now following the team\u2019s embarrassing shutout loss to the Indianapolis Colts, the latest failure in a down season. At least one NFL insider who ha",
+      "link": "",
+      "pubDate": "2026-12-14T17:36:18-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "The 2020 Eagles Offense: Where Are They Now?",
+      "description": "Following an embarrassing shutout loss to the Indianapolis Colts, it\u2019s good to take a step back from the 2026 Philadelphia [] The post The 2020 Eagles Offense: Where Are They Now? appeared first on Philadelphia Sports Nation.",
+      "link": "https://phlsportsnation.com/2026/12/14/the-2020-eagles-offense-where-are-they-now/",
+      "pubDate": "Mon, 14 Dec 2026 21:51:39 +0000",
+      "author": "Jonah Casel",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "PHL Sports Nation"
+    },
+    {
+      "title": "Shane Steichen might not be available to the Eagles",
+      "description": "Understandably, there\u2019s a good deal of Shane Steichen speculation going on following the Philadelphia Eagles\u2019 shutout loss to the Indianapolis Colts. It\u2019s hard to ignore the former Eagles offensive coordinator looking chummy with the likes of Jeffrey",
+      "link": "",
+      "pubDate": "2026-12-14T15:54:58-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "Eagles\u2019 chief medical officer reportedly on leave related to Jalen Hurts\u2019 blood clots situation",
+      "description": "Philadelphia Eagles vice president of athlete care/chief medical officer/head team physician Arsh Dhanota has taken a personal leave from the team that is \u201crelated but not limited to\u201d Jalen Hurts\u2019 season-ending blood clots situation, according to a r",
+      "link": "",
+      "pubDate": "2026-12-14T15:34:12-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "Eagles-Colts snap counts: Eli Stowers leads tight end playing time",
+      "description": "The official snap counts from the Philadelphia Eagles\u2019 Week 14 loss to the Indianapolis Colts are in. Let\u2019s take a look and run through some analysis. OFFENSE DEFENSE SPECIAL TEAMS DID NOT PLAY INACTIVE: Riq Woolen, Kelee Ringo, Jonathan Jones, Jerem",
+      "link": "",
+      "pubDate": "2026-12-14T15:01:24-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "Report: Eagles EDGE Jalyx Hunt status 'in question' after breaking hand vs. Colts",
+      "description": "The Eagles could be without yet another starter Saturday against the Seahawks.",
+      "link": "https://www.phillyvoice.com/report-eagles-edge-jalyx-hunt-broken-hand-injury-update-colts-seahawks-nfl/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Mon, 14 Dec 2026 19:46:16 +0000",
+      "author": "Geoff Mosher",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-06T212901Z_784689114_MT1USATODAY30547048_RTRMADP_3_NFL-PHILADELPHI.JPG",
+      "team": "eagles",
+      "source": "PhillyVoice Eagles"
+    },
+    {
+      "title": "Joel Embiid downgraded to probable against Magic",
+      "description": "Currently in the midst of a three-game losing streak, the last thing the Philadelphia 76ers needed in advance of tonight\u2019s game against the Orlando Magic was another injury. Alas, if the Sixers hope to regain their winning ways, it\u2019s possible they\u2019ll",
+      "link": "",
+      "pubDate": "2026-12-14T14:16:02-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "sixers",
+      "source": "Liberty Ballers"
+    },
+    {
+      "title": "2027 NFL Mock Draft: Eagles 7-round simulation, Version 5.0",
+      "description": "The Eagles are squarely back in the hunt for a top five pick in the 2027 NFL Draft after getting walloped by the Indianapolis Colts on Sunday. As of today, they hold the eighth pick in the draft with their final weeks of the season being a lineup of ",
+      "link": "",
+      "pubDate": "2026-12-14T13:46:33-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "Jalyx Hunt injury: Eagles edge rusher reportedly suffers broken hand",
+      "description": "Bad news for one of the more prominent Philadelphia Eagles defenders, edge rusher Jalyx Hunt suffered a broken hand during the team\u2019s Week 14 loss to the Indianapolis Colts, according to reports. Hunt left the game in the first quarter with a hand in",
+      "link": "",
+      "pubDate": "2026-12-14T13:28:29-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "NFC Playoff Picture: Eagles likely to be officially eliminated in Week 15",
+      "description": "The Philadelphia Eagles are somehow still alive in the NFC playoff picture despite dropping to 4-9 after a shutout loss to the Indianapolis Colts. They have not yet been mathematically eliminated from postseason contention. So, you\u2019re telling me ther",
+      "link": "",
+      "pubDate": "2026-12-14T12:54:11-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "The Eagles were never ready for the Colts to take away the deep ball",
+      "description": "The Colts had an answer for Joe Milton's big throws. Nick Sirianni and the Eagles had nothing to punch back with.",
+      "link": "https://www.phillyvoice.com/eagles-nick-sirianni-joe-milton-offense-failure-colts-nfl-rumors/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Mon, 14 Dec 2026 17:45:07 +0000",
+      "author": "Nick Tricome",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-13T200343Z_988832709_MT1USATODAY30583417_RTRMADP_3_NFL-INDIANAPOLI.JPG",
+      "team": "eagles",
+      "source": "PhillyVoice Eagles"
+    },
+    {
+      "title": "As the Eagles\u2019 Offense Hits a 64-Year Low, Braden Mann Remains a Lone Bright Spot",
+      "description": "After suffering through the first thirteen Eagles games of the 2026 NFL season\u2014much like me\u2014you may now feel Philadelphia shouldn\u2019t [] The post As the Eagles Offense Hits a 64-Year Low, Braden Mann Remains a Lone Bright Spot appeared first on Philade",
+      "link": "https://phlsportsnation.com/2026/12/14/a-mann-for-all-seasons/",
+      "pubDate": "Mon, 14 Dec 2026 16:23:10 +0000",
+      "author": "Michael Thomas Leibrandt",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "PHL Sports Nation"
+    },
+    {
       "title": "5 Sixers thoughts: Joel Embiid looks lost, bench suddenly sliding and more",
       "description": "Will Joel Embiid find his way out of his shooting struggles? He knows the Sixers need a better version of the former NBA MVP.",
       "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-joel-embiid-stats-shooting-kentavious-caldwell-pope-anfernee-simons-nick-nurse-nba/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
@@ -413,8 +563,8 @@
       "source": "PhillyVoice Eagles"
     },
     {
-      "title": "Looking for Some Great Philadelphia Football? High School Brings Home the Championship \u2014 Yet Again",
-      "description": "Let\u2019s suppose that that the merriment of your Holiday season is somewhat lessoned of late now that the Eagles have [] The post Looking for Some Great Philadelphia Football? High School Brings Home the Championship \u2014 Yet Again appeared first on Philad",
+      "title": "St. Joe\u2019s Prep, Imhotep Charter Keep Championship Football Alive in Philadelphia",
+      "description": "Let\u2019s suppose the merriment of your Holiday season has lessened a bit lately, now that the Eagles have squandered that [] The post St. Joe\u2019s Prep, Imhotep Charter Keep Championship Football Alive in Philadelphia appeared first on Philadelphia Sports ",
       "link": "https://phlsportsnation.com/2026/12/14/looking-for-some-great-philadelphia-football-high-school-brings-home-the-championship-yet-again/",
       "pubDate": "Mon, 14 Dec 2026 12:51:04 +0000",
       "author": "Michael Thomas Leibrandt",
@@ -433,26 +583,6 @@
       "source": "PhillyVoice Eagles"
     },
     {
-      "title": "Nick Sirianni comments on his first losing season as the Eagles\u2019 head coach",
-      "description": "The Eagles somehow looked even worse on Sunday against the Colts, and lost in a shut-out, 27-0, at home in Philadelphia. Head coach Nick Sirianni spoke to reporters afterward and gave a lot of credit to the Colts, but also talked about the Eagles off",
-      "link": "",
-      "pubDate": "2026-12-13T23:11:00-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
-      "title": "Eagles vs. Seahawks odds: Opening lines for Week 15 matchup",
-      "description": "If you thought the Philadelphia Eagles\u2019 shutout loss to the Indianapolis Colts was ugly (it was), things might get even worse next weekend. The Birds are 9.5-point home underdogs to the Seattle Seahawks in a Week 15 Saturday game, according to FanDue",
-      "link": "",
-      "pubDate": "2026-12-13T21:26:57-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
       "title": "Handing out 10 awards from the Eagles-Colts game",
       "description": "Eagles fans decided that the team isn't even worth booing anymore this season.",
       "link": "https://www.phillyvoice.com/handing-out-10-awards-eagles-colts-game/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
@@ -461,16 +591,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-13T205212Z_1511563312_MT1USATODAY30583462_RTRMADP_3_NFL-INDIANAPOL.JPG",
       "team": "eagles",
       "source": "PhillyVoice Eagles"
-    },
-    {
-      "title": "Eagles vs. Colts: The good, the bad, and the ugly",
-      "description": "At least the fans bothered to show up, because no one else did. The Eagles and Indianapolis Colts played what looked like a preseason game of what team could be worse on Sunday at Lincoln Financial Field. In a game between two teams with seven combin",
-      "link": "",
-      "pubDate": "2026-12-13T17:41:19-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
     },
     {
       "title": "Full injury reports for Sixers-Magic on Monday",
@@ -573,36 +693,6 @@
       "source": "PhillyVoice Eagles"
     },
     {
-      "title": "Sixers Bell Ringer: Yet again, what the hell was that?",
-      "description": "Sixers Bell Ringer Season Standings:LeBron James \u2013 6VJ Edgecombe \u2013 4Jaylen Brown \u2013 3.5Tyrese Maxey \u2013 3.5Joel Embiid \u2013 3Dominick Barlow \u2013 1Adem Bona \u2013 1Kentavious Caldwell-Pope \u2013 1Anfernee Simons \u2013 1Dean Wade \u2013 1 It\u2019s getting hard to watch, y\u2019all. The",
-      "link": "",
-      "pubDate": "2026-12-12T23:00:00-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "sixers",
-      "source": "Liberty Ballers"
-    },
-    {
-      "title": "Sixers need to do some soul searching after another embarrassing loss",
-      "description": "What the hell is happening with the Philadelphia 76ers? They were deservedly booed at the final buzzer as they suffered another lifeless loss Saturday, this time to the Orlando Magic, 118-100. That\u2019s two straight dispiriting losses on their home floo",
-      "link": "",
-      "pubDate": "2026-12-12T22:11:09-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "sixers",
-      "source": "Liberty Ballers"
-    },
-    {
-      "title": "Sixers-Magic: Game Discussion Thread",
-      "description": "Game Details When: Saturday, December 12, 7:30 pm ETWhere: Xfinity Mobile Arena, Philadelphia, PAWatch: NBC Sports PhiladelphiaRadio: 97.5 The FanaticFollow: @LibertyBallers",
-      "link": "",
-      "pubDate": "2026-12-12T19:00:00-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "sixers",
-      "source": "Liberty Ballers"
-    },
-    {
       "title": "Should Sixers Be Concerned About Recent Struggles?",
       "description": "The Philadelphia 76ers have begun to lose some of their enthusiasm following an outstanding start to the 2026\u201327 NBA season. [] The post Should Sixers Be Concerned About Recent Struggles? appeared first on Philadelphia Sports Nation.",
       "link": "https://phlsportsnation.com/2026/12/11/should-the-sixers-be-concerned-about-their-recent-struggles/",
@@ -621,16 +711,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-10-22T213408Z_789721286_MT1USATODAY30155375_RTRMADP_3_NBA-CLEVELAND-C.JPG",
       "team": "sixers",
       "source": "PhillyVoice Sixers"
-    },
-    {
-      "title": "Jaylen Brown, Dean Wade remain out as Sixers host Magic",
-      "description": "Injury report is out! The Philadelphia 76ers will remain without the services of Jaylen Brown and Dean Wade when they face the Orlango Magic on Saturday, with both remaining sidelined due to hamstring injuries (and illness, in Wade\u2019s case). Brown has",
-      "link": "",
-      "pubDate": "2026-12-11T17:16:17-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "sixers",
-      "source": "Liberty Ballers"
     },
     {
       "title": "Which Phillies free agent signing will have the best season?",
@@ -793,16 +873,6 @@
       "source": "PHL Sports Nation"
     },
     {
-      "title": "Eagles vs Colts Prediction: Week 14 Preview and Picks",
-      "description": "Two weeks ago, the Eagles looked destined to spend December discussing draft position. Now Joe Milton has given Philadelphia something [] The post Eagles vs Colts Prediction: Week 14 Preview and Picks appeared first on Philadelphia Sports Nation.",
-      "link": "https://phlsportsnation.com/2026/12/08/eagles-vs-colts-prediction-week-14-preview-and-picks/",
-      "pubDate": "Tue, 08 Dec 2026 19:00:00 +0000",
-      "author": "PHLSportsNation",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "PHL Sports Nation"
-    },
-    {
       "title": "Eagles' Nick Sirianni on Jalen Hurts' health: 'All I know is that my relationship with Jalen is strong'",
       "description": "Sirianni said he misses Hurts \"dearly\" during a call in to WIP, but couldn't offer much else about the Eagles QB's status.",
       "link": "https://www.phillyvoice.com/eagles-jalen-hurts-health-update-blood-clots-nicole-lynn-statement-nick-siranni-wip-interview/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
@@ -819,36 +889,6 @@
       "pubDate": "Tue, 08 Dec 2026 17:49:57 +0000",
       "author": "Jimmy Kempski",
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-08-28T225220Z_1464137927_MT1USATODAY29682368_RTRMADP_3_NFL-CINCINNATI.JPG",
-      "team": "eagles",
-      "source": "PhillyVoice Eagles"
-    },
-    {
-      "title": "RECAP: Coming Up Short in the Desert\u2014Cardinals Beat Eagles, 39\u201338",
-      "description": "There was literally no chance that Cardinals first-time starter Kedon Slovis could throw for 309 yards and three touchdowns and [] The post RECAP: Coming Up Short in the Desert\u2014Cardinals Beat Eagles, 39\u201338 appeared first on Philadelphia Sports Nation",
-      "link": "https://phlsportsnation.com/2026/12/08/coming-up-short-in-the-desert-cardinals-beat-eagles-39-38/",
-      "pubDate": "Tue, 08 Dec 2026 13:58:14 +0000",
-      "author": "Michael Thomas Leibrandt",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "PHL Sports Nation"
-    },
-    {
-      "title": "How the Eagles can still make the playoffs",
-      "description": "Three of the Eagles' losses this season, including their Week 13 implosion against the Cardinals, have been by an combined seven total points.",
-      "link": "https://www.phillyvoice.com/can-eagles-still-make-playoffs-scenarios-nfc-east-wild-card-giants-cowboys-commanders-rams-seahawks/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Tue, 08 Dec 2026 13:25:32 +0000",
-      "author": "Evan Macy",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-07T011105Z_1038793968_MT1USATODAY30533997_RTRMADP_3_PHILADELPHIA-E.JPG",
-      "team": "eagles",
-      "source": "PhillyVoice Eagles"
-    },
-    {
-      "title": "At least there's no delusion now. The Eagles can wipe the slate clean.",
-      "description": "As fun as another win Sunday would've been, that implosion to the Cardinals makes everything crystal clear for the Eagles. They can fully look ahead to next year.",
-      "link": "https://www.phillyvoice.com/eagles-reality-check-rebuild-nfl-draft-picks-cardinals-loss-howie-roseman-plans-nick-sirianni/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Mon, 07 Dec 2026 20:23:25 +0000",
-      "author": "Nick Tricome",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-11-26T205707Z_1505895129_MT1USATODAY30452740_RTRMADP_3_NFL-PHILADEL_VU9tNMz.JPG",
       "team": "eagles",
       "source": "PhillyVoice Eagles"
     },
@@ -1099,16 +1139,6 @@
       "pubDate": "Thu, 03 Dec 2026 13:48:45 +0000",
       "author": "Adam Aaronson",
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-03T022111Z_1319714720_MT1USATODAY30498657_RTRMADP_3_NBA-DENVER-NUG.JPG",
-      "team": "sixers",
-      "source": "PhillyVoice Sixers"
-    },
-    {
-      "title": "Sixers' Nick Nurse named NBA Eastern Conference Coach of the Month",
-      "description": "The Sixers' 16-5 start to the season across October and November earned head coach Nick Nurse recognition.",
-      "link": "https://www.phillyvoice.com/sixers-head-coach-nick-nurse-named-nba-eastern-conference-coach-month-76ers-news-analysis/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Wed, 02 Dec 2026 18:35:32 +0000",
-      "author": "Adam Aaronson",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-11-29T011520Z_1830409874_MT1USATODAY30470067_RTRMADP_3_NBA-PHILADELPH.JPG",
       "team": "sixers",
       "source": "PhillyVoice Sixers"
     },
@@ -1549,16 +1579,6 @@
       "pubDate": "Wed, 28 Oct 2026 18:36:45 +0000",
       "author": "Nick Tricome",
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-10-28T012740Z_1525144286_MT1USATODAY30202037_RTRMADP_3_NHL-COLUMBUS-B.JPG",
-      "team": "flyers",
-      "source": "PhillyVoice Flyers"
-    },
-    {
-      "title": "Time is fickle. So are these Flyers.",
-      "description": "The Flyers had to scramble back for an overtime loss against Columbus after getting yet another wakeup call. But it's too far into the season for those now.",
-      "link": "https://www.phillyvoice.com/flyers-going-backwards-blue-jackets-loss-rick-tocchet-nhl-standings/?utm_source=flyers&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Wed, 28 Oct 2026 02:58:41 +0000",
-      "author": "Nick Tricome",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-10-27T233128Z_1417855047_MT1USATODAY30200749_RTRMADP_3_NHL-COLUMBUS-B.JPG",
       "team": "flyers",
       "source": "PhillyVoice Flyers"
     },
