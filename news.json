@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T10:38:55.250112+00:00",
-  "count": 165,
+  "updated": "2026-12-17T16:58:45.093789+00:00",
+  "count": 163,
   "articles": [
     {
       "title": "Report: Sixers interested in Jalen Smith, Moussa Cisse",
@@ -31,6 +31,26 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-10-28T234042Z_487909328_MT1USATODAY30210071_RTRMADP_3_NHL-PHILADELPHI.JPG",
       "team": "flyers",
       "source": "PhillyVoice Flyers"
+    },
+    {
+      "title": "Eagles News: \u201cLanding in the top five picks would make Howie Roseman and the Eagles the ultimate wild card\u201d",
+      "description": "Welcome to The Linc, the daily Philadelphia Eagles news and links roundup at Bleeding Green Nation! I always think it\u2019s funny when some insist that there\u2019s ZERO chance the Eagles would take a quarterback when they have Jalen Hurts \u2026 since people thou",
+      "link": "",
+      "pubDate": "2026-12-17T11:51:27-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "Report: Sixers have not seriously engaged Wizards on Anthony Davis-Joel Embiid trade",
+      "description": "On Monday, Marc Stein of The Stein Line sent Sixers fans into a doom spiral when he reported the Sixers were a team to watch in Anthony Davis trade talks. Three days later, Tony Jones of The Athletic did his best to talk fans off the ledge. Multiple ",
+      "link": "",
+      "pubDate": "2026-12-17T11:13:02-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "sixers",
+      "source": "Liberty Ballers"
     },
     {
       "title": "Jaylen Brown, Dean Wade upgraded to questionable after returning to practice as full participants",
@@ -171,16 +191,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-13T013635Z_1588965242_MT1USATODAY30577309_RTRMADP_3_NBA-ORLANDO-MA.JPG",
       "team": "sixers",
       "source": "PhillyVoice Sixers"
-    },
-    {
-      "title": "Eagles-Colts: Staff picks, betting odds, and more for two teams hitting the reset button",
-      "description": "The Colts are done. The Eagles are, too, after last week's meltdown. But they still have a season to play out.",
-      "link": "https://www.phillyvoice.com/eagles-colts-week-14-picks-predictions-odds-joe-milton-saquon-barkley-anthony-richardson-jonathan-taylor/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Sat, 12 Dec 2026 10:00:00 +0000",
-      "author": "Nick Tricome",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-06T214549Z_1132412295_MT1USATODAY30545258_RTRMADP_3_NFL-PHILADELPH.JPG",
-      "team": "eagles",
-      "source": "PhillyVoice Eagles"
     },
     {
       "title": "Phillies 2027 way too early 26-man roster prediction 1.0",
@@ -373,6 +383,66 @@
       "source": "SportsTalk Philly"
     },
     {
+      "title": "Eagles-Seahawks Week 15 odds preview: And now time for the actually tough part of the schedule",
+      "description": "After to losing back-to-back games to teams well under .500, the Eagles now face the defending Super Bowl champs, who are surging.",
+      "link": "https://www.phillyvoice.com/eagles-seahawks-week-15-odds-preview-sportsbooks-betting-saquon-barkley-jaxon-smith-njigba-devonta-smith/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Thu, 17 Dec 2026 16:34:38 +0000",
+      "author": "Geoff Mosher",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-10-19T140311Z_1851602739_MT1USATODAY30128864_RTRMADP_3_NFL-CAROLINA_tYvXb32.JPG",
+      "team": "eagles",
+      "source": "PhillyVoice Eagles"
+    },
+    {
+      "title": "Eagles-Seahawks Week 15 injury report, with analysis",
+      "description": "The Philadelphia Eagles listed 17 players on their initial Tuesday injury report, ahead of their Saturday evening matchup against the Seattle Seahawks. That's down from 26 players last week, although they did place Jalyx Hunt and Jonathan Greenard on",
+      "link": "https://www.phillyvoice.com/eagles-seahawks-week-15-injury-report-analysis-2026/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Thu, 17 Dec 2026 15:53:17 +0000",
+      "author": "Jimmy Kempski",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-11-22T180558Z_1183857558_MT1USATODAY30424571_RTRMADP_3_NFL-PITTSBUR_mUdBbX6.JPG",
+      "team": "eagles",
+      "source": "PhillyVoice Eagles"
+    },
+    {
+      "title": "Sixers look to right the ship against Mavericks",
+      "description": "Hopefully, we will be able to look back on the last two weeks from the Philadelphia 76ers as a meaningless blip in the midst of a long NBA season. The Sixers went ice cold to close out their NBA Cup journey against the Hawks. They then looked increas",
+      "link": "",
+      "pubDate": "2026-12-17T09:30:00-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "sixers",
+      "source": "Liberty Ballers"
+    },
+    {
+      "title": "Who's left for the Phillies? A look at the top remaining relief pitchers",
+      "description": "At some point the players and owners will reach an agreement and the offseason will resume. Whenever that happens, the Phillies are going to be actively looking to sign some relievers.",
+      "link": "https://www.phillyvoice.com/mlb-free-agent-rumors-phillies-top-remaining-relief-pitchers-bullpen-aj-minter-raisel-iglesias-gregory-soto-news/?utm_source=phillies&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Thu, 17 Dec 2026 14:11:05 +0000",
+      "author": "Evan Macy",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-10-08T005348Z_1693322509_MT1USATODAY30023803_RTRMADP_3_MLB-NLDS-LOS-A.JPG",
+      "team": "phillies",
+      "source": "PhillyVoice"
+    },
+    {
+      "title": "Three Positive Things After Eagles Shutout Loss to Colts",
+      "description": "After surrendering 309 yards and 3 touchdowns to 3rd-string Cardinals backup QB Kedon Slovis, the Philadelphia Eagles said, \u201cHold my [] The post Three Positive Things After Eagles Shutout Loss to Colts appeared first on Philadelphia Sports Nation.",
+      "link": "https://phlsportsnation.com/2026/12/17/three-positive-things-after-eagles-shutout-loss-to-colts/",
+      "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000",
+      "author": "Dane Dillard",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "PHL Sports Nation"
+    },
+    {
+      "title": "The 76ers Are Facing Their First Real Test of the Season",
+      "description": "From Early Dominance to December Adversity The Philadelphia 76ers appeared to be one of the leagues most formidable teams for [] The post The 76ers Are Facing Their First Real Test of the Season appeared first on Philadelphia Sports Nation.",
+      "link": "https://phlsportsnation.com/2026/12/17/the-76ers-are-facing-their-first-real-test-of-the-season/",
+      "pubDate": "Thu, 17 Dec 2026 11:05:28 +0000",
+      "author": "Cooper Hubbard",
+      "thumbnail": null,
+      "team": "sixers",
+      "source": "PHL Sports Nation"
+    },
+    {
       "title": "Eagles Injury Report: Riq Woolen among 4 players who did not practice",
       "description": "The Philadelphia Eagles issued their second official injury report of the week on Wednesday in advance of their Week 15 Saturday game against the Seattle Seahawks. The Eagles listed four players under DID NOT PARTICIPATE: Darius Cooper, Drew Kendall,",
       "link": "",
@@ -381,16 +451,6 @@
       "thumbnail": null,
       "team": "eagles",
       "source": "Bleeding Green Nation"
-    },
-    {
-      "title": "Eagles-Seahawks Week 15 injury report, with analysis",
-      "description": "The Philadelphia Eagles listed 17 players on their initial Tuesday injury report, ahead of their Saturday evening matchup against the Seattle Seahawks. That's down from 26 players last week, although they did place Jalyx Hunt and Jonathan Greenard on",
-      "link": "https://www.phillyvoice.com/eagles-seahawks-week-15-injury-report-analysis-2026/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Wed, 16 Dec 2026 22:48:43 +0000",
-      "author": "Jimmy Kempski",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-11-22T180558Z_1183857558_MT1USATODAY30424571_RTRMADP_3_NFL-PITTSBUR_mUdBbX6.JPG",
-      "team": "eagles",
-      "source": "PhillyVoice Eagles"
     },
     {
       "title": "Full injury report for Sixers-Mavericks",
@@ -481,16 +541,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2018-01-19T151732Z_2096519198_MT1USATODAY10552401_RTRMADP_3_NBA-TORONTO-RA.JPG",
       "team": "sixers",
       "source": "PhillyVoice Sixers"
-    },
-    {
-      "title": "Eagles-Seahawks Week 15 odds preview: And now time for the actually tough part of the schedule",
-      "description": "After to losing back-to-back games to teams well under .500, the Eagles now face the defending Super Bowl champs, who are surging.",
-      "link": "https://www.phillyvoice.com/eagles-seahawks-week-15-odds-preview-sportsbooks-betting-saquon-barkley-jaxon-smith-njigba-devonta-smith/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Wed, 16 Dec 2026 14:02:15 +0000",
-      "author": "Geoff Mosher",
-      "thumbnail": "https://media.phillyvoice.com/static/global/images/PhillyVoice_OpenGraph_Logo.jpg",
-      "team": "eagles",
-      "source": "PhillyVoice Eagles"
     },
     {
       "title": "Eagles issue estimated injury report ahead of Seahawks game",
@@ -603,16 +653,6 @@
       "source": "PhillyVoice Eagles"
     },
     {
-      "title": "Eagles-Colts Film Review: This offensive coaching staff can\u2019t come back next season",
-      "description": "I\u2019m not sure what else to say. I\u2019ve been moaning all year! The Eagles were shut out 27-0 by the Colts, finished with 168 yards and nine first downs, and went 0-for-8 on third down. They did not score a touchdown, did not convert a fourth down, or sco",
-      "link": "",
-      "pubDate": "2026-12-15T10:51:04-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
       "title": "Matvei Michkov, Flyers got mean against Florida, and held on for a win",
       "description": "Of course it wasn't pretty by the end, but the Flyers skated with an edge, and stuck together.",
       "link": "https://www.phillyvoice.com/flyers-panthers-matvei-michkov-brad-marchand-fued-trevor-zegras-goal-highlights-nhl/?utm_source=flyers&utm_medium=rss&utm_campaign=pv-site",
@@ -633,26 +673,6 @@
       "source": "PhillyVoice Eagles"
     },
     {
-      "title": "Sixers Bell Ringer: Magic put on a clinic in demolition of Sixers",
-      "description": "Sixers Bell Ringer Season Standings:LeBron James \u2013 6VJ Edgecombe \u2013 4Jaylen Brown \u2013 3.5Tyrese Maxey \u2013 3.5Joel Embiid \u2013 3Dominick Barlow \u2013 2Adem Bona \u2013 1Kentavious Caldwell-Pope \u2013 1Anfernee Simons \u2013 1Dean Wade \u2013 1 The Sixers traveled to Orlando on Tues",
-      "link": "",
-      "pubDate": "2026-12-14T22:07:15-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "sixers",
-      "source": "Liberty Ballers"
-    },
-    {
-      "title": "Where\u2019s the pride? Sixers get waxed by Magic again",
-      "description": "Even when it seemed like things couldn\u2019t worse, they did. For the second time in three days, the Philadelphia 76ers\u2019 horrific effort was met with a crushing 133-101 defeat at the hands of the Orlando Magic. It is their fourth loss in a row. Jaylen Br",
-      "link": "",
-      "pubDate": "2026-12-14T21:27:08-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "sixers",
-      "source": "Liberty Ballers"
-    },
-    {
       "title": "Sixers stage an embarrassing defensive showing, drop fourth straight game",
       "description": "Franz Wagner and Paolo Banchero were unavailable for the Orlando Magic, but the Sixers' defense on Monday still might have reached rock bottom.",
       "link": "https://www.phillyvoice.com/sixers-vs-magic-76ers-news-analysis-nick-nurse-lebron-james-tyrese-maxey-joel-embiid-nba-rumors-scores/?utm_source=sixers&utm_medium=rss&utm_campaign=pv-site",
@@ -661,16 +681,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-15T004126Z_1169963260_MT1USATODAY30591222_RTRMADP_3_NBA-PHILADELPH.JPG",
       "team": "sixers",
       "source": "PhillyVoice Sixers"
-    },
-    {
-      "title": "Sixers-Magic: Game Discussion Thread",
-      "description": "Game Details When:Monday, December 14, 7:00 p.m. ETWhere:Kia Center, Orlando, FLWatch:NBCSP+/PCK-PHI, PeacockRadio:97.5 The FanaticFollow:@LibertyBallers",
-      "link": "",
-      "pubDate": "2026-12-14T18:30:00-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "sixers",
-      "source": "Liberty Ballers"
     },
     {
       "title": "The 2020 Eagles Offense: Where Are They Now?",
@@ -903,16 +913,6 @@
       "source": "PHL Sports Nation"
     },
     {
-      "title": "The Sirianni-Era Eagles Against the Spread: What the Numbers Actually Say",
-      "description": "Since Nick Sirianni took over in 2021, the Eagles have been one of the most successful teams in football. Theyve [] The post The Sirianni-Era Eagles Against the Spread: What the Numbers Actually Say appeared first on Philadelphia Sports Nation.",
-      "link": "https://phlsportsnation.com/2026/12/09/the-sirianni-era-eagles-against-the-spread-what-the-numbers-actually-say/",
-      "pubDate": "Wed, 09 Dec 2026 21:00:00 +0000",
-      "author": "PHLSportsNation",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "PHL Sports Nation"
-    },
-    {
       "title": "The Flyers are really good at losing one-goal games",
       "description": "The Flyers can play well enough to stay close, but never enough to actually win or to not be left scrambling from behind. And that's a miserable spot to be.",
       "link": "https://www.phillyvoice.com/flyers-one-goal-losses-nhl-leader-trevor-zegras-benching-rumors/?utm_source=flyers&utm_medium=rss&utm_campaign=pv-site",
@@ -921,16 +921,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-09T022309Z_1051818684_MT1USATODAY30547513_RTRMADP_3_NHL-PHILADELPH.JPG",
       "team": "flyers",
       "source": "PhillyVoice Flyers"
-    },
-    {
-      "title": "Philly Sports Weekend Recap: Villanova Claims Big 5 Classic, St. Joe\u2019s Prep Advances to State Final",
-      "description": "None of our Philly college teams will be in the college postseason \u2014 but it\u2019s always a good time for an exciting [] The post Philly Sports Weekend Recap: Villanova Claims Big 5 Classic, St. Joe\u2019s Prep Advances to State Final appeared first on Philade",
-      "link": "https://phlsportsnation.com/2026/12/09/another-electric-sports-weekend-in-ole-philadelphia/",
-      "pubDate": "Wed, 09 Dec 2026 20:15:14 +0000",
-      "author": "Michael Thomas Leibrandt",
-      "thumbnail": null,
-      "team": "general",
-      "source": "PHL Sports Nation"
     },
     {
       "title": "Why Ramon Laureano could make or break the Phillies\u2019 outfield in 2027",
@@ -1561,16 +1551,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-11-02T001122Z_2029057224_MT1USATODAY30252060_RTRMADP_3_NHL-UTAH-MAMMO.JPG",
       "team": "flyers",
       "source": "PhillyVoice Flyers"
-    },
-    {
-      "title": "Free agent relievers: Phillies need lots of new blood in bullpen",
-      "description": "There's a deep, rich pool of free agent relievers out there. The Phillies just have to be willing to spend.",
-      "link": "https://www.phillyvoice.com/free-agent-relievers-phillies-free-agent-rumors-news-bullpen-david-bednar-gregory-soto-bryan-abreu/?utm_source=phillies&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Thu, 29 Oct 2026 13:46:47 +0000",
-      "author": "Evan Macy",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-10-01T044139Z_215990110_MT1USATODAY29964084_RTRMADP_3_MLB-WILDCARD-CH.JPG",
-      "team": "phillies",
-      "source": "PhillyVoice"
     },
     {
       "title": "With another lethargic start, and loss, maybe this is just who the Flyers are",
