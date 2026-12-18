@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:19:53.934795+00:00",
+  "updated": "2026-12-18T21:21:31.891731+00:00",
   "scores": {
     "phillies": {
       "recent": [],
@@ -212,18 +212,6 @@
       "recent": [],
       "upcoming": [
         {
-          "date": "12/18",
-          "home": "OTT",
-          "away": "CHI",
-          "homeLogo": "",
-          "awayLogo": "",
-          "league": "NHL",
-          "name": "Chicago Blackhawks at Ottawa Senators",
-          "shortName": "CHI @ OTT",
-          "time": "1:00 PM ET",
-          "status": "scheduled"
-        },
-        {
           "date": "12/20",
           "home": "OTT",
           "away": "CHI",
@@ -281,6 +269,18 @@
           "name": "Chicago Blackhawks at Dallas Stars",
           "shortName": "CHI @ DAL",
           "time": "8:00 PM ET",
+          "status": "scheduled"
+        },
+        {
+          "date": "1/5",
+          "home": "MTL",
+          "away": "CHI",
+          "homeLogo": "",
+          "awayLogo": "",
+          "league": "NHL",
+          "name": "Chicago Blackhawks at Montreal Canadiens",
+          "shortName": "CHI @ MTL",
+          "time": "7:30 PM ET",
           "status": "scheduled"
         }
       ]
