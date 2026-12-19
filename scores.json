@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:58:41.102156+00:00",
+  "updated": "2026-12-19T22:45:07.334334+00:00",
   "scores": {
     "phillies": {
       "recent": [],
@@ -81,18 +81,6 @@
     "eagles": {
       "recent": [],
       "upcoming": [
-        {
-          "date": "12/19",
-          "home": "PHI",
-          "away": "SEA",
-          "homeLogo": "",
-          "awayLogo": "",
-          "league": "NFL",
-          "name": "Seattle Seahawks at Philadelphia Eagles",
-          "shortName": "SEA @ PHI",
-          "time": "5:00 PM ET",
-          "status": "scheduled"
-        },
         {
           "date": "12/25",
           "home": "PHI",
