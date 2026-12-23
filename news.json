@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T11:54:17.748200+00:00",
-  "count": 166,
+  "updated": "2026-12-23T18:18:43.521179+00:00",
+  "count": 167,
   "articles": [
     {
       "title": "Sixers mailbag: Why Tyrese Maxey and Anfernee Simons play together so often",
@@ -21,6 +21,16 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-20T003905Z_1449993448_MT1USATODAY30630114_RTRMADP_3_NFL-SEATTLE-SE.JPG",
       "team": "eagles",
       "source": "PhillyVoice Eagles"
+    },
+    {
+      "title": "Bobby Jones: An Appreciation",
+      "description": "Bobby Jones turned 75 last week, a milestone that brought to mind a long-ago Inquirer profile by George Shirk, the late Sixers beat writer. It was an unusually revealing piece, one that artfully illustrated the complexity of the Hall of Fame forward.",
+      "link": "",
+      "pubDate": "2026-12-23T09:44:27-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "sixers",
+      "source": "Liberty Ballers"
     },
     {
       "title": "Full injury reports for Sixers-Rockets on Wednesday",
@@ -51,36 +61,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-22T002701Z_532619323_MT1USATODAY30644067_RTRMADP_3_NHL-COLUMBUS-BL.JPG",
       "team": "flyers",
       "source": "PhillyVoice Flyers"
-    },
-    {
-      "title": "Eagles-Seahawks Film Review: Much more impressed with Joe Milton and players than the coaching staff",
-      "description": "Last week, I moaned about the Eagles going an entire game without targeting a single post, corner, or go route. It was such a condensed passing attack. This week, the Eagles attacked downfield! What on earth was last week all about?! I quite enjoyed ",
-      "link": "",
-      "pubDate": "2026-12-21T17:41:23-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
-      "title": "Should Sixers pursue Gary Trent Jr. after Bucks circumvention scandal?",
-      "description": "On Saturday night, the NBA announced the long-awaited results of its investigation into the inexplicable four-year, $64.0 million contract that the Milwaukee Bucks gave Gary Trent Jr. this past offseason. As it turns out, the only logical explanation",
-      "link": "",
-      "pubDate": "2026-12-21T11:41:06-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "sixers",
-      "source": "Liberty Ballers"
-    },
-    {
-      "title": "Sixers should be able to keep building momentum vs. Hornets",
-      "description": "The Sixers finally did it. After an ugly four-game losing streak that cost them the first place spot in the Eastern Conference, the Sixers managed to get back to winning on Thursday against the Mavericks with a 111-108 victory. Next up on Monday even",
-      "link": "",
-      "pubDate": "2026-12-21T08:16:51-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "sixers",
-      "source": "Liberty Ballers"
     },
     {
       "title": "Week 15 stock watch: Finally, the Eagles can (officially) look to the future",
@@ -343,6 +323,86 @@
       "source": "SportsTalk Philly"
     },
     {
+      "title": "How long can Mike Gansey wait to acquire a big man?",
+      "description": "With the season approximately two months old, it feels like Mike Gansey has hit his first true test as Sixers\u2019 president of basketball operations. The honeymoon that existed for most of the first month of the season is over. December has sent a loud ",
+      "link": "",
+      "pubDate": "2026-12-23T12:11:47-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "sixers",
+      "source": "Liberty Ballers"
+    },
+    {
+      "title": "Bobby Shantz, last living Philadelphia A\u2019s player and former MVP, passes away",
+      "description": "Bobby Shantz, an important figure in Philadelphia baseball lore and the last living member of the Philadelphia Athletics, died last week, a family member confirmed to Tyler Kepner of The Athletic. Shantz was 101 years old. A 5-foot-6, 140-pound south",
+      "link": "https://www.philliesnation.com/2026/12/bobby-shantz-last-living-philadelphia-as-player-and-former-mvp-passes-away/",
+      "pubDate": "Wed, 23 Dec 2026 17:07:57 +0000",
+      "author": "Ty Daubert",
+      "thumbnail": null,
+      "team": "phillies",
+      "source": "Phillies Nation"
+    },
+    {
+      "title": "Eagles get more confirmation that Joe Milton\u2019s season is over",
+      "description": "Joe Milton suffered an ankle injury during the Philadelphia Eagles\u2019 Week 15 loss to the Seattle Seahawks on Saturday that led the following reporting on Sunday: MRI testing confirmed on Sunday that Milton suffered a high ankle sprain, and it\u2019s unlike",
+      "link": "",
+      "pubDate": "2026-12-23T11:57:30-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "Eagles News: Landon Dickerson says Jordan Mailata never making a Pro Bowl is \u201cabsurd\u201d",
+      "description": "Welcome to The Linc, the daily Philadelphia Eagles news and links roundup at Bleeding Green Nation! Jordan Mailata ranks third among offensive tackles graded by Pro Football Focus this season, only behind Penei Sewell and Trent Williams. He\u2019s absolut",
+      "link": "",
+      "pubDate": "2026-12-23T11:33:36-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "Eagles-Texans: Staff picks, betting odds, and more for an aimless Christmas Eve",
+      "description": "By all accounts, the Eagles' Christmas Eve matchup with the Texans is shaping up to be anything but must-see TV.",
+      "link": "https://www.phillyvoice.com/eagles-texans-week-16-picks-betting-odds-predictions-tanner-mckee-cj-stroud-christmas-eve/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Wed, 23 Dec 2026 15:11:35 +0000",
+      "author": "Nick Tricome",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/2025-01-03T033335Z_219775977_MT1USATODAY25103489_RTRMADP_3_NFL-DALLAS-COWB.JPG",
+      "team": "eagles",
+      "source": "PhillyVoice Eagles"
+    },
+    {
+      "title": "Eagles lose defensive tackle to season-ending injury",
+      "description": "Philadelphia Eagles defensive tackle Byron Young will miss the rest of the 2026 season due a pectoral injury, according to a report from NFL insider Jeremy Fowler. Young got hurt in the third quarter of the Eagles\u2019 Week 15 loss to the Seattle Seahawk",
+      "link": "",
+      "pubDate": "2026-12-23T10:10:51-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
+      "title": "Five players the Eagles should shut down for the rest of the season",
+      "description": "The Philadelphia Eagles are mathematically eliminated from playoff contention, and they have three meaningless games left on their schedule. At this point in the season, there is nothing to be gained by playing a handful of injured players who are cr",
+      "link": "https://www.phillyvoice.com/five-players-eagles-should-shut-down-rest-season-saquon-barkley-jalen-carter-zack-baun-dallas-goedert-nolan-smith/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
+      "pubDate": "Wed, 23 Dec 2026 13:38:50 +0000",
+      "author": "Jimmy Kempski",
+      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-06T220312Z_1288547548_MT1USATODAY30547888_RTRMADP_3_NFL-PHILADELPH.JPG",
+      "team": "eagles",
+      "source": "PhillyVoice Eagles"
+    },
+    {
+      "title": "Sixers host Rockets in final home game before annual West Coast trip",
+      "description": "The Philadelphia 76ers\u2019 season has sunk into a tailspin. Losers of five of their last six games, many in lopsided fashion, the good vibes of the first quarter of the year have utterly vanished. The Sixers are missing a ton of open shots and had one o",
+      "link": "",
+      "pubDate": "2026-12-23T07:00:00-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "sixers",
+      "source": "Liberty Ballers"
+    },
+    {
       "title": "Eagles Injury Report: Saquon Barkley among players listed under DNP",
       "description": "The Philadelphia Eagles issued their second official injury report of the week on Tuesday in advance of their Week 16 Thursday game against the Houston Texans on Christmas Eve. Note that this report is an estimation because the team held a walkthroug",
       "link": "",
@@ -493,16 +553,6 @@
       "source": "Liberty Ballers"
     },
     {
-      "title": "Eagles issue estimated injury report ahead of Texans game",
-      "description": "The Philadelphia Eagles issued their first official injury report of the week on Monday in advance of their Week 16 Thursday game against the Houston Texans on Christmas Eve. Note that this report is an estimation because the team held a walkthrough ",
-      "link": "",
-      "pubDate": "2026-12-21T20:52:27-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
-    },
-    {
       "title": "Top 50 Phillies stories of 2026",
       "description": "What did Phillies fans read about this year? Here are the highest rated articles by page views on PhilliesNation.com from the 2026 Phillies season. Data is from Jan. 1 to Oct. 31. Thank you for your support and readership this season. Don Mattingly s",
       "link": "https://www.philliesnation.com/2026/12/top-50-phillies-stories-of-2026/",
@@ -611,16 +661,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-19T224621Z_1551923909_MT1USATODAY30633373_RTRMADP_3_NFL-SEATTLE-SE.JPG",
       "team": "eagles",
       "source": "PhillyVoice Eagles"
-    },
-    {
-      "title": "Joel Embiid to reportedly be re-evaluated in one week after rolled ankle in win over Mavs",
-      "description": "Update: 5:27 p.m.: Embiid hasn\u2019t just been ruled out against the Charlotte Hornets, but could be set to miss the next four games. ESPN\u2019s Kris Rhim has reported that Embiid will be reevaluated for a left ankle sprain/bone bruise. Embiid suffered this ",
-      "link": "",
-      "pubDate": "2026-12-20T17:23:07-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "sixers",
-      "source": "Liberty Ballers"
     },
     {
       "title": "Full injury reports for Sixers-Hornets on Monday",
@@ -783,16 +823,6 @@
       "source": "PhillyVoice Sixers"
     },
     {
-      "title": "Eagles-Seahawks Week 15 odds preview: And now time for the actually tough part of the schedule",
-      "description": "After to losing back-to-back games to teams well under .500, the Eagles now face the defending Super Bowl champs, who are surging.",
-      "link": "https://www.phillyvoice.com/eagles-seahawks-week-15-odds-preview-sportsbooks-betting-saquon-barkley-jaxon-smith-njigba-devonta-smith/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Thu, 17 Dec 2026 16:34:38 +0000",
-      "author": "Geoff Mosher",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-10-19T140311Z_1851602739_MT1USATODAY30128864_RTRMADP_3_NFL-CAROLINA_tYvXb32.JPG",
-      "team": "eagles",
-      "source": "PhillyVoice Eagles"
-    },
-    {
       "title": "Who's left for the Phillies? A look at the top remaining relief pitchers",
       "description": "At some point the players and owners will reach an agreement and the offseason will resume. Whenever that happens, the Phillies are going to be actively looking to sign some relievers.",
       "link": "https://www.phillyvoice.com/mlb-free-agent-rumors-phillies-top-remaining-relief-pitchers-bullpen-aj-minter-raisel-iglesias-gregory-soto-news/?utm_source=phillies&utm_medium=rss&utm_campaign=pv-site",
@@ -849,16 +879,6 @@
       "pubDate": "Wed, 16 Dec 2026 16:48:47 +0000",
       "author": "Jimmy Kempski",
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-13T201207Z_1249539740_MT1USATODAY30584749_RTRMADP_3_NFL-NEW-YORK-G.JPG",
-      "team": "eagles",
-      "source": "PhillyVoice Eagles"
-    },
-    {
-      "title": "Eagles defense is paying the price for a putrid offense",
-      "description": "It's almost a waste of time to look for answers at this point. The Eagles' season has been a wasted one, and a ton of potential has been wasted in front of our faces for three and a half months now.",
-      "link": "https://www.phillyvoice.com/eagles-defense-snaps-injuries-vic-fangio-nick-sirianni-howie-roseman-time-of-possession-news-analysis/?utm_source=eagles&utm_medium=rss&utm_campaign=pv-site",
-      "pubDate": "Wed, 16 Dec 2026 15:36:19 +0000",
-      "author": "Evan Macy",
-      "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-13T190024Z_1073268447_MT1USATODAY30581998_RTRMADP_3_NFL-INDIANAPOL.JPG",
       "team": "eagles",
       "source": "PhillyVoice Eagles"
     },
@@ -1311,16 +1331,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-09-05T233705Z_359504018_MT1USATODAY29751527_RTRMADP_3_MLB-ATLANTA-BRA.JPG",
       "team": "phillies",
       "source": "PhillyVoice"
-    },
-    {
-      "title": "Edmundo Sosa to sign multi-year deal with Minnesota Twins",
-      "description": "Edmundo Sosa has a new home. The former Phillies utility man is signing with the Minnesota Twins, per ESPNs Jeff Passan. The deal is for two years and $17.5 million, with incentives that could see him earn up to $21 million. Sosa can also opt out aft",
-      "link": "https://www.philliesnation.com/2026/11/philadelphia-phillies-edmundo-sosa-news-offseason-signing-minnesota-twins/",
-      "pubDate": "Sun, 29 Nov 2026 14:11:03 +0000",
-      "author": "Destiny Lugardo",
-      "thumbnail": null,
-      "team": "phillies",
-      "source": "Phillies Nation"
     },
     {
       "title": "The Phillies lost another infielder, as fan favorite Edmundo Sosa reportedly signs with Twins",
