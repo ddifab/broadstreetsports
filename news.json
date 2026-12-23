@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:59:33.063168+00:00",
+  "updated": "2026-12-23T04:54:39.993429+00:00",
   "count": 166,
   "articles": [
     {
@@ -31,16 +31,6 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-22T021452Z_1614244880_MT1USATODAY30645897_RTRMADP_3_NBA-PHILADELPH.JPG",
       "team": "sixers",
       "source": "PhillyVoice Sixers"
-    },
-    {
-      "title": "Joel Embiid, LeBron James ruled out vs. Rockets",
-      "description": "The Sixers released their injury report ahead of their upcoming matchup with the Houston Rockets, and, unfortunately, Joel Embiid is not the only major Sixer listed. LeBron James has also been ruled out with low back/sciatica management. That\u2019s not i",
-      "link": "",
-      "pubDate": "2026-12-22T17:37:44-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "sixers",
-      "source": "Liberty Ballers"
     },
     {
       "title": "The Flyers had a major shot to shift their outlook, then let it go",
@@ -101,6 +91,16 @@
       "thumbnail": "https://media.phillyvoice.com/media/original_images/2026-12-19T003322Z_1018859187_MT1USATODAY30621734_RTRMADP_3_NHL-DETROIT-RE.JPG",
       "team": "flyers",
       "source": "PhillyVoice Flyers"
+    },
+    {
+      "title": "Amid outside noise, Tyrese Maxey found his shot again in a big way vs. Dallas",
+      "description": "The Sixers weren\u2019t doing anything well during their four-game losing streak. It seems simple to say, but it was stunning just how bad they were in every aspect of the game for the last three of the slump, all of which were defeats by at least 17 poin",
+      "link": "",
+      "pubDate": "2026-12-18T09:37:25-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "sixers",
+      "source": "Liberty Ballers"
     },
     {
       "title": "Joel Embiid says 'I'm not getting traded,' wants to spend entire career with Sixers",
@@ -343,6 +343,16 @@
       "source": "SportsTalk Philly"
     },
     {
+      "title": "Eagles Injury Report: Saquon Barkley among players listed under DNP",
+      "description": "The Philadelphia Eagles issued their second official injury report of the week on Tuesday in advance of their Week 16 Thursday game against the Houston Texans on Christmas Eve. Note that this report is an estimation because the team held a walkthroug",
+      "link": "",
+      "pubDate": "2026-12-22T19:28:58-05:00",
+      "author": "",
+      "thumbnail": null,
+      "team": "eagles",
+      "source": "Bleeding Green Nation"
+    },
+    {
       "title": "Eagles-Seahawks Film Review: Quinyon Mitchell relished his matchup against Jaxon Smith-Njigba",
       "description": "I went back through the play-by-play of the Eagles\u2019 last two games to check something. Excluding a Sam Darnold kneel-down, the Indianapolis Colts and Seattle Seahawks ran the ball 70 times against the Eagles. How many of those runs do you think lost ",
       "link": "",
@@ -511,16 +521,6 @@
       "thumbnail": null,
       "team": "sixers",
       "source": "Liberty Ballers"
-    },
-    {
-      "title": "Eagles activate Uar Bernard to the practice squad",
-      "description": "The Philadelphia Eagles are activating Uar Bernard to the practice squad, according to an official team announcement. Bernard was previously placed on the \u201cpractice squad injured list\u201d (essentially the practice squad version of injured reserve) back ",
-      "link": "",
-      "pubDate": "2026-12-21T17:40:29-05:00",
-      "author": "",
-      "thumbnail": null,
-      "team": "eagles",
-      "source": "Bleeding Green Nation"
     },
     {
       "title": "Eagles-Texans tickets are dirt cheap \u2014 there's a reason",
