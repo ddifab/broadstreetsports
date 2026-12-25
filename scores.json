@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:16:05.764742+00:00",
+  "updated": "2026-12-25T02:49:18.413571+00:00",
   "scores": {
     "phillies": {
       "recent": [],
@@ -81,18 +81,6 @@
     "eagles": {
       "recent": [],
       "upcoming": [
-        {
-          "date": "12/25",
-          "home": "PHI",
-          "away": "HOU",
-          "homeLogo": "",
-          "awayLogo": "",
-          "league": "NFL",
-          "name": "Houston Texans at Philadelphia Eagles",
-          "shortName": "HOU @ PHI",
-          "time": "8:15 PM ET",
-          "status": "scheduled"
-        },
         {
           "date": "1/3",
           "home": "SF",
