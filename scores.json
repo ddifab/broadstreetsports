@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T01:45:42.447378+00:00",
+  "updated": "2026-12-28T08:56:05.144455+00:00",
   "scores": {
     "phillies": {
       "recent": [],
@@ -111,18 +111,6 @@
       "recent": [],
       "upcoming": [
         {
-          "date": "12/28",
-          "home": "LAC",
-          "away": "PHI",
-          "homeLogo": "",
-          "awayLogo": "",
-          "league": "NBA",
-          "name": "Philadelphia 76ers at LA Clippers",
-          "shortName": "PHI @ LAC",
-          "time": "9:00 PM ET",
-          "status": "scheduled"
-        },
-        {
           "date": "12/30",
           "home": "SAC",
           "away": "PHI",
@@ -180,6 +168,18 @@
           "name": "Oklahoma City Thunder at Philadelphia 76ers",
           "shortName": "OKC @ PHI",
           "time": "7:30 PM ET",
+          "status": "scheduled"
+        },
+        {
+          "date": "1/9",
+          "home": "PHI",
+          "away": "MIA",
+          "homeLogo": "",
+          "awayLogo": "",
+          "league": "NBA",
+          "name": "Miami Heat at Philadelphia 76ers",
+          "shortName": "MIA @ PHI",
+          "time": "7:00 PM ET",
           "status": "scheduled"
         }
       ]
