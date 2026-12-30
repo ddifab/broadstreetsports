@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T23:58:36.391977+00:00",
+  "updated": "2026-12-30T04:48:03.030164+00:00",
   "scores": {
     "phillies": {
       "recent": [],
@@ -111,18 +111,6 @@
       "recent": [],
       "upcoming": [
         {
-          "date": "12/30",
-          "home": "SAC",
-          "away": "PHI",
-          "homeLogo": "",
-          "awayLogo": "",
-          "league": "NBA",
-          "name": "Philadelphia 76ers at Sacramento Kings",
-          "shortName": "PHI @ SAC",
-          "time": "10:00 PM ET",
-          "status": "scheduled"
-        },
-        {
           "date": "12/31",
           "home": "PHX",
           "away": "PHI",
@@ -181,24 +169,24 @@
           "shortName": "MIA @ PHI",
           "time": "7:00 PM ET",
           "status": "scheduled"
+        },
+        {
+          "date": "1/10",
+          "home": "TOR",
+          "away": "PHI",
+          "homeLogo": "",
+          "awayLogo": "",
+          "league": "NBA",
+          "name": "Philadelphia 76ers at Toronto Raptors",
+          "shortName": "PHI @ TOR",
+          "time": "6:00 PM ET",
+          "status": "scheduled"
         }
       ]
     },
     "flyers": {
       "recent": [],
       "upcoming": [
-        {
-          "date": "12/30",
-          "home": "CHI",
-          "away": "VGK",
-          "homeLogo": "",
-          "awayLogo": "",
-          "league": "NHL",
-          "name": "Vegas Golden Knights at Chicago Blackhawks",
-          "shortName": "VGK @ CHI",
-          "time": "8:00 PM ET",
-          "status": "scheduled"
-        },
         {
           "date": "1/1",
           "home": "CHI",
@@ -257,6 +245,18 @@
           "name": "Chicago Blackhawks at New Jersey Devils",
           "shortName": "CHI @ NJ",
           "time": "12:00 PM ET",
+          "status": "scheduled"
+        },
+        {
+          "date": "1/11",
+          "home": "PHI",
+          "away": "CHI",
+          "homeLogo": "",
+          "awayLogo": "",
+          "league": "NHL",
+          "name": "Chicago Blackhawks at Philadelphia Flyers",
+          "shortName": "CHI @ PHI",
+          "time": "7:30 PM ET",
           "status": "scheduled"
         }
       ]
