@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T00:48:44.581745+00:00",
+  "updated": "2026-12-31T07:30:05.173300+00:00",
   "scores": {
     "phillies": {
       "recent": [],
@@ -111,18 +111,6 @@
       "recent": [],
       "upcoming": [
         {
-          "date": "12/31",
-          "home": "PHX",
-          "away": "PHI",
-          "homeLogo": "",
-          "awayLogo": "",
-          "league": "NBA",
-          "name": "Philadelphia 76ers at Phoenix Suns",
-          "shortName": "PHI @ PHX",
-          "time": "9:00 PM ET",
-          "status": "scheduled"
-        },
-        {
           "date": "1/2",
           "home": "MIL",
           "away": "PHI",
@@ -180,6 +168,18 @@
           "name": "Philadelphia 76ers at Toronto Raptors",
           "shortName": "PHI @ TOR",
           "time": "6:00 PM ET",
+          "status": "scheduled"
+        },
+        {
+          "date": "1/13",
+          "home": "PHI",
+          "away": "WSH",
+          "homeLogo": "",
+          "awayLogo": "",
+          "league": "NBA",
+          "name": "Washington Wizards at Philadelphia 76ers",
+          "shortName": "WSH @ PHI",
+          "time": "8:00 PM ET",
           "status": "scheduled"
         }
       ]
