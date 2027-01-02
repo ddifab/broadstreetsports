@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T00:19:50.468350+00:00",
+  "updated": "2027-01-02T07:18:08.038650+00:00",
   "scores": {
     "phillies": {
       "recent": [],
@@ -111,18 +111,6 @@
       "recent": [],
       "upcoming": [
         {
-          "date": "1/2",
-          "home": "MIL",
-          "away": "PHI",
-          "homeLogo": "",
-          "awayLogo": "",
-          "league": "NBA",
-          "name": "Philadelphia 76ers at Milwaukee Bucks",
-          "shortName": "PHI @ MIL",
-          "time": "8:00 PM ET",
-          "status": "scheduled"
-        },
-        {
           "date": "1/5",
           "home": "PHI",
           "away": "ATL",
@@ -180,6 +168,18 @@
           "name": "Washington Wizards at Philadelphia 76ers",
           "shortName": "WSH @ PHI",
           "time": "8:00 PM ET",
+          "status": "scheduled"
+        },
+        {
+          "date": "1/15",
+          "home": "PHI",
+          "away": "BKN",
+          "homeLogo": "",
+          "awayLogo": "",
+          "league": "NBA",
+          "name": "Brooklyn Nets at Philadelphia 76ers",
+          "shortName": "BKN @ PHI",
+          "time": "7:00 PM ET",
           "status": "scheduled"
         }
       ]
